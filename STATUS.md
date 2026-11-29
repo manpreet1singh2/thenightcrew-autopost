@@ -1,10 +1,10 @@
 # 📊 TheNightCrew Publishing Dashboard
-_Last update: 29 Nov 2026, 11:11 pm IST · auto-refresh har ghante_
+_Last update: 30 Nov 2026, 5:28 am IST · auto-refresh har ghante_
 
-## Aaj (2026-11-29) — target 6
+## Aaj (2026-11-30) — target 6
 | ✅ Published | ⏳ Processing | 🕒 Pending | 🔁 Retry | ❌ Failed | ⏭️ Skipped |
 |---|---|---|---|---|---|
-| 0 | 0 | 0 | 0 | 6 | 0 |
+| 0 | 0 | 6 | 0 | 0 | 0 |
 
 ## Connected accounts
 | Platform | Account | Eligible | Followers / Subs | Aaj published |
@@ -14,12 +14,12 @@ _Last update: 29 Nov 2026, 11:11 pm IST · auto-refresh har ghante_
 ## Schedule (aaj)
 | # | Time (IST) | Channel | Status | Content | Link / Error |
 |---|---|---|---|---|---|
-| 1 | 9:00 am | The night crew | ❌ failed (1) | – | `Cannot read properties of null (reading 'match')` |
-| 2 | 11:24 am | The night crew | ❌ failed (1) | – | `Cannot read properties of null (reading 'match')` |
-| 3 | 1:48 pm | The night crew | ❌ failed (1) | – | `Cannot read properties of null (reading '0')` |
-| 4 | 4:12 pm | The night crew | ❌ failed (1) | – | `Cannot read properties of null (reading 'match')` |
-| 5 | 6:36 pm | The night crew | ❌ failed (1) | – | `Cannot read properties of null (reading 'match')` |
-| 6 | 9:00 pm | The night crew | ❌ failed (1) | – | `Cannot read properties of null (reading '0')` |
+| 1 | 9:00 am | The night crew | 🕒 pending | – |  |
+| 2 | 11:24 am | The night crew | 🕒 pending | – |  |
+| 3 | 1:48 pm | The night crew | 🕒 pending | – |  |
+| 4 | 4:12 pm | The night crew | 🕒 pending | – |  |
+| 5 | 6:36 pm | The night crew | 🕒 pending | – |  |
+| 6 | 9:00 pm | The night crew | 🕒 pending | – |  |
 
 ## Quota (aaj)
 - YouTube: 0 / 10,000 units (upload ≈ 1,600)

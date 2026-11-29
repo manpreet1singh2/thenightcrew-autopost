@@ -1,292 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-11-23": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1795372200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:40760259",
-     "sourceKind": "stock",
-     "title": "GTA 6 on Xbox Series S: How Does It Actually Run?",
-     "remoteId": "1636864297449804",
-     "publishedAt": 1795392725378,
-     "permalink": "https://www.facebook.com/reel/1636864297449804/"
-    },
-    {
-     "i": 1,
-     "at": 1795375800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:28214713",
-     "sourceKind": "stock",
-     "title": "MrBeast Gives Tareq $44K After GTA 6 Heist Challenge",
-     "remoteId": "2827115391037079",
-     "publishedAt": 1795392736424,
-     "permalink": "https://www.facebook.com/reel/2827115391037079/"
-    },
-    {
-     "i": 2,
-     "at": 1795379400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 3,
-     "at": 1795383000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Bad control character in string literal in JSON at position 199 (line 1 column 200)"
-    },
-    {
-     "i": 4,
-     "at": 1795386600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:36741984",
-     "sourceKind": "stock",
-     "title": "GTA 6 at 60 FPS on PC: Could It Cost Less Than Expected?",
-     "remoteId": "1809011443664533",
-     "publishedAt": 1795424106958,
-     "permalink": "https://www.facebook.com/reel/1809011443664533/"
-    },
-    {
-     "i": 5,
-     "at": 1795390200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:41041623",
-     "sourceKind": "stock",
-     "title": "Whatnot Sets Seller Commission to 0% for Black Friday Weekend",
-     "remoteId": "2214600156161830",
-     "publishedAt": 1795424120792,
-     "permalink": "https://www.facebook.com/reel/2214600156161830/"
-    },
-    {
-     "i": 6,
-     "at": 1795393800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:16304316",
-     "sourceKind": "stock",
-     "title": "GTA 6 Xbox Build Leak: The 209 GB Files & PC Port Talk",
-     "remoteId": "1018031297286036",
-     "publishedAt": 1795424130996,
-     "permalink": "https://www.facebook.com/reel/1018031297286036/"
-    },
-    {
-     "i": 7,
-     "at": 1795397400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:28153809",
-     "sourceKind": "stock",
-     "title": "Salameh Gives His $44K GTA 6 Prize to His Mom",
-     "remoteId": "1475419434548111",
-     "publishedAt": 1795424145545,
-     "permalink": "https://www.facebook.com/reel/1475419434548111/"
-    },
-    {
-     "i": 8,
-     "at": 1795401000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 9,
-     "at": 1795404600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 10,
-     "at": 1795408200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 11,
-     "at": 1795411800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 12,
-     "at": 1795415400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 13,
-     "at": 1795419000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 14,
-     "at": 1795422600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 15,
-     "at": 1795426200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 16,
-     "at": 1795429800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 17,
-     "at": 1795433400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 18,
-     "at": 1795437000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 19,
-     "at": 1795440600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 20,
-     "at": 1795444200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 21,
-     "at": 1795447800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 22,
-     "at": 1795451400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 23,
-     "at": 1795455000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-11-24": {
    "slots": [
     {
@@ -1408,6 +1122,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-11-30": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796009400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1796018040000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1796026680000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1796035320000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796043960000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1796052600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -1678,7 +1460,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1795974062580,
+  "fetchedAt": 1795996728306,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1694,5 +1476,5 @@
    }
   ]
  },
- "discoveredOn": "2026-11-29"
+ "discoveredOn": "2026-11-30"
 }
