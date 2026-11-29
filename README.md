@@ -41,6 +41,6 @@ Steps: `local/README.md`. Short me: FreeVideo install → `brew install node ffm
 4. Repo → Settings → Secrets and variables → Actions me ye secrets add/update karo: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`. Secret values ko chat ya repository files me commit mat karo.
 5. Actions → **youtube-connect** → Run workflow (redirect_url blank) → job summary ka Allow link kholo → correct YouTube channel choose karke Allow karo. Browser localhost error dikhaye to address bar ka poora URL copy karo.
 6. **youtube-connect** dobara Run karo; `redirect_url` input me copied URL paste karo. Successful run channel ko encrypted `automation-state/yt-tokens.json` me store karega.
-7. **publisher** ko pehle `dry=true` se test karo. Preview sahi ho to `dry=false` se run karo. YouTube cap 6/day hai; actual uploads Google quota aur available source videos par depend karenge.
+7. **publisher** ko pehle `dry=true` se test karo. Pehla real upload default `unlisted` rahega. Public karne ke liye repo Variables me `YT_PRIVACY=public` set karo. Category default `23` (Comedy) hai; badalna ho to `YT_CATEGORY` set karo. YouTube cap 6/day hai, lekin `dailyTarget=6` sab connected platforms ke beech shared hai; actual uploads Google quota aur available source videos par depend karenge.
 
 Required GitHub secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`. Optional direct-token input: `YT_REFRESH_TOKENS` (comma-separated refresh tokens). Refresh tokens ko kabhi public files me mat rakho.
