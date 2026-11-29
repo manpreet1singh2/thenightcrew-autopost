@@ -3,7 +3,8 @@
 // 2) Link kholo → channel chuno → Allow. Browser "127.0.0.1 refused to connect" dikhayega — wo normal hai.
 // 3) Address bar ka poora URL copy karo → youtube-connect dobara Run karo, "redirect_url" me paste karo.
 // Refresh token encrypted form me automation-state/yt-tokens.json me save hota hai; log me kabhi nahi chhapta.
-import { checks } from "../lib/envclean.js";
+const suppliedClientId = (process.env.YT_CLIENT_ID || "").trim();
+const { checks } = await import("../lib/envclean.js");
 import { appendFileSync } from "node:fs";
 import { saveChannel, storedChannels } from "../lib/ytstore.js";
 
@@ -11,8 +12,8 @@ const env = process.env;
 const REDIRECT = "http://127.0.0.1:8085/callback";
 const summary = (s) => { console.log(s); if (env.GITHUB_STEP_SUMMARY) appendFileSync(env.GITHUB_STEP_SUMMARY, s + "\n"); };
 
-if (!env.YT_CLIENT_ID || !env.YT_CLIENT_SECRET) {
-  summary("❌ GitHub secrets me YT_CLIENT_ID aur YT_CLIENT_SECRET chahiye.");
+if (!suppliedClientId || !env.YT_CLIENT_SECRET) {
+  summary("❌ GitHub Actions secrets me YT_CLIENT_ID aur YT_CLIENT_SECRET set karo. YouTube Connect stale config.json client ID par fallback nahi karega.");
   process.exit(1);
 }
 if (!checks.YT_CLIENT_ID || !checks.YT_CLIENT_SECRET) {
