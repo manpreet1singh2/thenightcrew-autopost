@@ -32,3 +32,15 @@ Steps: `local/README.md`. Short me: FreeVideo install → `brew install node ffm
 - Sirf apni/permission wali videos `clip-queue.txt` me daalo.
 - Instagram ke liye Page se Instagram Business account link karna hoga (abhi linked nahi hai).
 - Content badalna: brand/CTA `prompt.txt`, backup topics `posts.json`, per-page settings `pages.json`.
+
+## 3. YouTube Shorts (GitHub Actions)
+
+1. Google Cloud Console me **YouTube Data API v3** enable karo.
+2. OAuth consent screen configure karo; agar app Testing mode me hai to apna Google account Test users me add karo.
+3. OAuth Client ID ka type **Desktop app** rakho. Web/n8n OAuth JSON is GitHub flow ke redirect ke saath compatible nahi hai.
+4. Repo → Settings → Secrets and variables → Actions me ye secrets add/update karo: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`. Secret values ko chat ya repository files me commit mat karo.
+5. Actions → **youtube-connect** → Run workflow (redirect_url blank) → job summary ka Allow link kholo → correct YouTube channel choose karke Allow karo. Browser localhost error dikhaye to address bar ka poora URL copy karo.
+6. **youtube-connect** dobara Run karo; `redirect_url` input me copied URL paste karo. Successful run channel ko encrypted `automation-state/yt-tokens.json` me store karega.
+7. **publisher** ko pehle `dry=true` se test karo. Preview sahi ho to `dry=false` se run karo. YouTube cap 6/day hai; actual uploads Google quota aur available source videos par depend karenge.
+
+Required GitHub secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`. Optional direct-token input: `YT_REFRESH_TOKENS` (comma-separated refresh tokens). Refresh tokens ko kabhi public files me mat rakho.
