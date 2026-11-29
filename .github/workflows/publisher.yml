@@ -63,6 +63,8 @@ jobs:
           YT_REFRESH_TOKENS: ${{ secrets.YT_REFRESH_TOKENS }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           YT_MAX_UPLOADS_PER_DAY: ${{ vars.YT_MAX_UPLOADS_PER_DAY || '6' }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'unlisted' }}
+          YT_CATEGORY: ${{ vars.YT_CATEGORY || '23' }}
           DAILY_TARGET: ${{ vars.DAILY_TARGET }}
 
       - name: State + dashboard save
