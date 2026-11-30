@@ -1,310 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-11-24": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1795458600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:10385815",
-     "sourceKind": "stock",
-     "title": "GTA 6 Hacker Released on Licence, BBC Reports",
-     "remoteId": "2437734243708456",
-     "publishedAt": 1795468446476,
-     "permalink": "https://www.facebook.com/reel/2437734243708456/"
-    },
-    {
-     "i": 1,
-     "at": 1795462200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Bad control character in string literal in JSON at position 202 (line 1 column 203)"
-    },
-    {
-     "i": 2,
-     "at": 1795465800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading '0')"
-    },
-    {
-     "i": 3,
-     "at": 1795469400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8550211",
-     "sourceKind": "stock",
-     "title": "Simon’s Campaign Gets a Holiday Chapter",
-     "remoteId": "1128154783447250",
-     "publishedAt": 1795499707237,
-     "permalink": "https://www.facebook.com/reel/1128154783447250/"
-    },
-    {
-     "i": 4,
-     "at": 1795473000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:9921096",
-     "sourceKind": "stock",
-     "title": "GTA 6 Goes Hollywood: Jaws to Die Hard References",
-     "remoteId": "2288444901730172",
-     "publishedAt": 1795499723019,
-     "permalink": "https://www.facebook.com/reel/2288444901730172/"
-    },
-    {
-     "i": 5,
-     "at": 1795476600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6003990",
-     "sourceKind": "stock",
-     "title": "MrBeast aur 4 Lakh Ka Monitor? 😱",
-     "remoteId": "1483412213739340",
-     "publishedAt": 1795499733157,
-     "permalink": "https://www.facebook.com/reel/1483412213739340/"
-    },
-    {
-     "i": 6,
-     "at": 1795480200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:29834228",
-     "sourceKind": "stock",
-     "title": "GTA 6 Makes PlayStation History?",
-     "remoteId": "1679099720504485",
-     "publishedAt": 1795499741622,
-     "permalink": "https://www.facebook.com/reel/1679099720504485/"
-    },
-    {
-     "i": 7,
-     "at": 1795483800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:38672896",
-     "sourceKind": "stock",
-     "title": "MrBeast: Simon’s Holiday Campaign Chapter Is Here",
-     "remoteId": "1990507688612749",
-     "publishedAt": 1795541412637,
-     "permalink": "https://www.facebook.com/reel/1990507688612749/"
-    },
-    {
-     "i": 8,
-     "at": 1795487400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:9724998",
-     "sourceKind": "stock",
-     "title": "GTA 6 PC recompilation tracker? 👀",
-     "remoteId": "1484656673541839",
-     "publishedAt": 1795541433129,
-     "permalink": "https://www.facebook.com/reel/1484656673541839/"
-    },
-    {
-     "i": 9,
-     "at": 1795491000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:35614706",
-     "sourceKind": "stock",
-     "title": "MrBeast Car Crash Rumor: What’s Known?",
-     "remoteId": "1515164820432346",
-     "publishedAt": 1795541442005,
-     "permalink": "https://www.facebook.com/reel/1515164820432346/"
-    },
-    {
-     "i": 10,
-     "at": 1795494600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:29484562",
-     "sourceKind": "stock",
-     "title": "GTA 6 Saving: Can You Save During Missions?",
-     "remoteId": "1461896019247092",
-     "publishedAt": 1795541450275,
-     "permalink": "https://www.facebook.com/reel/1461896019247092/"
-    },
-    {
-     "i": 11,
-     "at": 1795498200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 12,
-     "at": 1795501800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 13,
-     "at": 1795505400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 14,
-     "at": 1795509000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 15,
-     "at": 1795512600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 16,
-     "at": 1795516200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 17,
-     "at": 1795519800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 18,
-     "at": 1795523400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 19,
-     "at": 1795527000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 20,
-     "at": 1795530600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 21,
-     "at": 1795534200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 22,
-     "at": 1795537800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 23,
-     "at": 1795541400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-11-25": {
    "slots": [
     {
@@ -1202,6 +898,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-01": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796095800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1796104440000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1796113080000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1796121720000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796130360000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1796139000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -1476,7 +1240,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796025410250,
+  "fetchedAt": 1796073274680,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1492,5 +1256,5 @@
    }
   ]
  },
- "discoveredOn": "2026-11-30"
+ "discoveredOn": "2026-12-01"
 }
