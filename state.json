@@ -908,8 +908,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:20218497",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Blair Socci is a Very Funny, Very Real Person - Houston Press",
+     "remoteId": "1098483949910541",
+     "publishedAt": 1796121802799,
+     "permalink": "https://www.facebook.com/reel/1098483949910541/"
     },
     {
      "i": 1,
@@ -918,8 +924,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6974169",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Zara And Kolor Join Forces For A Cross-Category Fashion Collection - BusinessTo",
+     "remoteId": "1157870366821664",
+     "publishedAt": 1796121819704,
+     "permalink": "https://www.facebook.com/reel/1157870366821664/"
     },
     {
      "i": 2,
@@ -928,8 +940,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6624489",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: 10 Funniest Episodes Of The Office, Ranked - TVLine",
+     "remoteId": "1115986614632762",
+     "publishedAt": 1796121836195,
+     "permalink": "https://www.facebook.com/reel/1115986614632762/"
     },
     {
      "i": 3,
@@ -938,8 +956,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:40885778",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: Hailey Bieber Shares a New Photo Showing Just How Much Baby Jack Looks Like Dad",
+     "remoteId": "28964188039919977",
+     "publishedAt": 1796121853506,
+     "permalink": "https://www.facebook.com/reel/28964188039919977/"
     },
     {
      "i": 4,
@@ -1061,7 +1085,15 @@
    "pexels:3694910",
    "4ce98ebab72aa36a1a198a35f951031e8f059b3120e17de4c15c3b64787d276b",
    "pexels:8724418",
-   "fb870e06fd6261b992cdc584daffc098b9e796b9426f9bc04b1ce148b9d898d6"
+   "fb870e06fd6261b992cdc584daffc098b9e796b9426f9bc04b1ce148b9d898d6",
+   "pexels:20218497",
+   "98e995a2c008e664e953704a7de4b36c02f7d0da3667e3eeb74bade2712d9369",
+   "pexels:6974169",
+   "cc8eb4879585580bdc29cf49d87e06c076e3a0b3bdec87e809750008570300fc",
+   "pexels:6624489",
+   "4f37efbe097b5d0586ddef809caaeb3bbeb0fea9ad6b54c53ba103e7b06c4fec",
+   "pexels:40885778",
+   "fbdec233afc6b29756e34b3c9c58c94cfab1d36aeb125a903ab760d80bd8c910"
   ]
  },
  "discovered": [],
@@ -1240,7 +1272,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796073274680,
+  "fetchedAt": 1796121782573,
   "list": [
    {
     "key": "facebook:628058697050691",
