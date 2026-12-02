@@ -1,319 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-11-25": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1795545000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Bad control character in string literal in JSON at position 91 (line 1 column 92)"
-    },
-    {
-     "i": 1,
-     "at": 1795548600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:39847252",
-     "sourceKind": "stock",
-     "title": "One Hour in GTA 6 to Win Dad a Muscle Car?!",
-     "remoteId": "1654593169683045",
-     "publishedAt": 1795573015232,
-     "permalink": "https://www.facebook.com/reel/1654593169683045/"
-    },
-    {
-     "i": 2,
-     "at": 1795552200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:17243363",
-     "sourceKind": "stock",
-     "title": "GTA 6 PC port on GitHub? It’s been shut down 👀",
-     "remoteId": "29342490245418727",
-     "publishedAt": 1795573023613,
-     "permalink": "https://www.facebook.com/reel/29342490245418727/"
-    },
-    {
-     "i": 3,
-     "at": 1795555800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:4883865",
-     "sourceKind": "stock",
-     "title": "Jetson ONE Takes on California’s Cliffs—MrBeast Left Behind?",
-     "remoteId": "2649848098916133",
-     "publishedAt": 1795573032353,
-     "permalink": "https://www.facebook.com/reel/2649848098916133/"
-    },
-    {
-     "i": 4,
-     "at": 1795559400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:14428783",
-     "sourceKind": "stock",
-     "title": "GTA 6 PC Port Repos Hit With DMCA Takedown",
-     "remoteId": "30573269265596880",
-     "publishedAt": 1795610259018,
-     "permalink": "https://www.facebook.com/reel/30573269265596880/"
-    },
-    {
-     "i": 5,
-     "at": 1795563000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8724248",
-     "sourceKind": "stock",
-     "title": "A Holiday Chapter for ‘It’s a Simon Thing’ 🎁",
-     "remoteId": "2069620606989922",
-     "publishedAt": 1795610267678,
-     "permalink": "https://www.facebook.com/reel/2069620606989922/"
-    },
-    {
-     "i": 6,
-     "at": 1795566600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading '0')"
-    },
-    {
-     "i": 7,
-     "at": 1795570200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:39753048",
-     "sourceKind": "stock",
-     "title": "Amelia Dimoldenberg Ending Chicken Shop Date? The Internet Has Questions",
-     "remoteId": "3683532281801324",
-     "publishedAt": 1795610304994,
-     "permalink": "https://www.facebook.com/reel/3683532281801324/"
-    },
-    {
-     "i": 8,
-     "at": 1795573800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 9,
-     "at": 1795577400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 10,
-     "at": 1795581000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 11,
-     "at": 1795584600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 12,
-     "at": 1795588200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 13,
-     "at": 1795591800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 14,
-     "at": 1795595400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 15,
-     "at": 1795599000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 16,
-     "at": 1795602600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 17,
-     "at": 1795606200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7688647",
-     "sourceKind": "stock",
-     "title": "MrBeast + Prime Video December 2026? 👀",
-     "remoteId": "1170364991994130",
-     "publishedAt": 1795627419884,
-     "permalink": "https://www.facebook.com/reel/1170364991994130/"
-    },
-    {
-     "i": 18,
-     "at": 1795609800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:35471094",
-     "sourceKind": "stock",
-     "title": "GTA 6 Scavenger Hunt Erupts Online",
-     "remoteId": "1096469846764203",
-     "publishedAt": 1795627432092,
-     "permalink": "https://www.facebook.com/reel/1096469846764203/"
-    },
-    {
-     "i": 19,
-     "at": 1795613400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:39082814",
-     "sourceKind": "stock",
-     "title": "MrBeast and Simon just dropped a holiday chapter 🎄",
-     "remoteId": "1801008380951581",
-     "publishedAt": 1795627462057,
-     "permalink": "https://www.facebook.com/reel/1801008380951581/"
-    },
-    {
-     "i": 20,
-     "at": 1795617000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 21,
-     "at": 1795620600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 22,
-     "at": 1795624200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "GTA 6",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 23,
-     "at": 1795627800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "MrBeast",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-11-26": {
    "slots": [
     {
@@ -990,6 +677,92 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-02": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796182200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7545943",
+     "sourceKind": "stock",
+     "title": "Funnier Without Forcing It",
+     "remoteId": "2091576864864648",
+     "publishedAt": 1796201346011,
+     "permalink": "https://www.facebook.com/reel/2091576864864648/"
+    },
+    {
+     "i": 1,
+     "at": 1796190840000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:40607656",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Alia Bhatt Lets daughter Raha To Be Loud And Disagree with Adults; Here’s Why -",
+     "remoteId": "2348264235928839",
+     "publishedAt": 1796201367342,
+     "permalink": "https://www.facebook.com/reel/2348264235928839/"
+    },
+    {
+     "i": 2,
+     "at": 1796199480000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:3694929",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: I'm A Celeb viewers hail 'comedy gold' moment between AJ Odudu and Sharky😆 #NewsForY",
+     "remoteId": "2238693510337998",
+     "publishedAt": 1796201373564,
+     "permalink": "https://www.facebook.com/reel/2238693510337998/"
+    },
+    {
+     "i": 3,
+     "at": 1796208120000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796216760000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1796225400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -1093,7 +866,13 @@
    "pexels:6624489",
    "4f37efbe097b5d0586ddef809caaeb3bbeb0fea9ad6b54c53ba103e7b06c4fec",
    "pexels:40885778",
-   "fbdec233afc6b29756e34b3c9c58c94cfab1d36aeb125a903ab760d80bd8c910"
+   "fbdec233afc6b29756e34b3c9c58c94cfab1d36aeb125a903ab760d80bd8c910",
+   "pexels:7545943",
+   "3adaa152e1ee3967f264378005b692547bbe7b655e5069bb4b2e85a66f002a1c",
+   "pexels:40607656",
+   "cc426c4bb87b35cfd147da3da4a14771e298904d2a369e17aa224ee6bb0f40cb",
+   "pexels:3694929",
+   "9103186d66650b390eece661dd4419ab65e7d6c4d4875543c26c07cee61fde92"
   ]
  },
  "discovered": [],
@@ -1272,7 +1051,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796121782573,
+  "fetchedAt": 1796201325986,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1288,5 +1067,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-01"
+ "discoveredOn": "2026-12-02"
 }
