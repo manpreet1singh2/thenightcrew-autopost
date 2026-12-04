@@ -1,82 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-11-28": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1795836600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7080972",
-     "sourceKind": "stock",
-     "title": "Small Moments, Big Smirks",
-     "remoteId": "1684105176441493",
-     "publishedAt": 1795860767740,
-     "permalink": "https://www.facebook.com/reel/1684105176441493/"
-    },
-    {
-     "i": 1,
-     "at": 1795845240000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 2,
-     "at": 1795853880000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading '0')"
-    },
-    {
-     "i": 3,
-     "at": 1795862520000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 4,
-     "at": 1795871160000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1795879800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-11-29": {
    "slots": [
     {
@@ -604,6 +528,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-05": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796441400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1796450040000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1796458680000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1796467320000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796475960000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1796484600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -912,7 +904,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796403183862,
+  "fetchedAt": 1796428131579,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -928,5 +920,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-04"
+ "discoveredOn": "2026-12-05"
 }
