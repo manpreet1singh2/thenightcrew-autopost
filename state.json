@@ -1,81 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-11-27": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1795750200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7017803",
-     "sourceKind": "stock",
-     "title": "When the Punchline Takes a Detour",
-     "remoteId": "2250569825877042",
-     "publishedAt": 1795766913028,
-     "permalink": "https://www.facebook.com/reel/2250569825877042/"
-    },
-    {
-     "i": 1,
-     "at": 1795758840000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "failed",
-     "attempts": 1,
-     "error": "Cannot read properties of null (reading 'match')"
-    },
-    {
-     "i": 2,
-     "at": 1795767480000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 3,
-     "at": 1795776120000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 4,
-     "at": 1795784760000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1795793400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-11-28": {
    "slots": [
     {
@@ -575,6 +500,86 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-04": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796355000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:5704779",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Highly Offensive: A Comedy Show For Thick-Skinned People [FRIDAY Night Edition] - Southla",
+     "remoteId": "2316714492210817",
+     "publishedAt": 1796370493393,
+     "permalink": "https://www.facebook.com/reel/2316714492210817/"
+    },
+    {
+     "i": 1,
+     "at": 1796363640000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7971671",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: ‘The Hunting Wives’ star Malin Akerman on sex as a superpower - New York Post",
+     "remoteId": "1142041458812995",
+     "publishedAt": 1796370516047,
+     "permalink": "https://www.facebook.com/reel/1142041458812995/"
+    },
+    {
+     "i": 2,
+     "at": 1796372280000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1796380920000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796389560000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1796398200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -692,7 +697,11 @@
    "pexels:6625037",
    "5cf3cb7600ae6359a8dacf76cb212bcfe89e75c2842aba60088c2446ad7c2b09",
    "pexels:8374164",
-   "3a824215504e4d9d210ca5b22e4f9f0d6dff3c77f98d2e6ee2c05f6d333300e4"
+   "3a824215504e4d9d210ca5b22e4f9f0d6dff3c77f98d2e6ee2c05f6d333300e4",
+   "pexels:5704779",
+   "94eeac401c6d3d5a9181e34214c542e734defacb70f4b99dbe298e0b2dc744bd",
+   "pexels:7971671",
+   "ea46a95f8f5f787e9cb66e8a39b36b657c3a2bab92a48fb08bf25622e70a13dc"
   ]
  },
  "discovered": [],
@@ -871,7 +880,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796296770029,
+  "fetchedAt": 1796370463595,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -887,5 +896,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-03"
+ "discoveredOn": "2026-12-04"
 }
