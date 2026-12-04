@@ -542,8 +542,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6980085",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: Panchayat Season 5 Review: A Delightful Comeback That Tickles The Funny Bone And Touc",
+     "remoteId": "2708745036246019",
+     "publishedAt": 1796403205333,
+     "permalink": "https://www.facebook.com/reel/2708745036246019/"
     },
     {
      "i": 3,
@@ -552,8 +558,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6625009",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: Shania Heart Lomboy: A beauty queen for sustainable fashion - Philstar.com",
+     "remoteId": "2349582605819517",
+     "publishedAt": 1796403212292,
+     "permalink": "https://www.facebook.com/reel/2349582605819517/"
     },
     {
      "i": 4,
@@ -562,8 +574,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8374212",
+     "sourceKind": "stock",
+     "title": "funny comedy people: 27 Golf Comedy Facts That Make Us Wonder What People Find Funny About It - Yahoo",
+     "remoteId": "29234970426123473",
+     "publishedAt": 1796403220407,
+     "permalink": "https://www.facebook.com/reel/29234970426123473/"
     },
     {
      "i": 5,
@@ -572,8 +590,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:10198554",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: “Date Someone Relevant”: Lakshya Recalls His PR Team Advising Him To Date A Sta",
+     "remoteId": "2591781501627365",
+     "publishedAt": 1796403228451,
+     "permalink": "https://www.facebook.com/reel/2591781501627365/"
     }
    ],
    "quota": {
@@ -701,7 +725,15 @@
    "pexels:5704779",
    "94eeac401c6d3d5a9181e34214c542e734defacb70f4b99dbe298e0b2dc744bd",
    "pexels:7971671",
-   "ea46a95f8f5f787e9cb66e8a39b36b657c3a2bab92a48fb08bf25622e70a13dc"
+   "ea46a95f8f5f787e9cb66e8a39b36b657c3a2bab92a48fb08bf25622e70a13dc",
+   "pexels:6980085",
+   "ff2a22a571087747d70dfc7fb69232c9753c6f36a4eeb32b7a7aa5699f38241c",
+   "pexels:6625009",
+   "cdd60b3cfdeb9e6b9b6cb9ba3fc3b288dd1499866064077e0522b9c82c75ba35",
+   "pexels:8374212",
+   "d1f871670f9ae1ec97b9e7849898fe05a6ec06ab92e2553e026a665a52608609",
+   "pexels:10198554",
+   "dc1c212c6bdf34e30356c71bd8dfc2750071c20618ade949742878447038f4aa"
   ]
  },
  "discovered": [],
@@ -880,7 +912,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796370463595,
+  "fetchedAt": 1796403183862,
   "list": [
    {
     "key": "facebook:628058697050691",
