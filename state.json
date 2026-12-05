@@ -538,8 +538,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7017799",
+     "sourceKind": "stock",
+     "title": "funny comedy people: The Secret Diary of Adrian Mole Aged 13 ¾ cast on stepping back into the 80s for the fami",
+     "remoteId": "1709984713847588",
+     "publishedAt": 1796455709494,
+     "permalink": "https://www.facebook.com/reel/1709984713847588/"
     },
     {
      "i": 1,
@@ -548,8 +554,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7970360",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: 55 Gift Ideas for Grandma That Are Just as Special as She Is - Oprah Daily",
+     "remoteId": "1458379509736574",
+     "publishedAt": 1796455719352,
+     "permalink": "https://www.facebook.com/reel/1458379509736574/"
     },
     {
      "i": 2,
@@ -725,7 +737,11 @@
    "pexels:8374212",
    "d1f871670f9ae1ec97b9e7849898fe05a6ec06ab92e2553e026a665a52608609",
    "pexels:10198554",
-   "dc1c212c6bdf34e30356c71bd8dfc2750071c20618ade949742878447038f4aa"
+   "dc1c212c6bdf34e30356c71bd8dfc2750071c20618ade949742878447038f4aa",
+   "pexels:7017799",
+   "f825b4d9425c1f2fec008f1ebefa9dfeb24ade48a59b14dcb60f0008780029e9",
+   "pexels:7970360",
+   "c234fbb469f68899df585cda014d338316cc5aa4d09e826138ff5e4248df4099"
   ]
  },
  "discovered": [],
@@ -904,7 +920,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796428131579,
+  "fetchedAt": 1796455691341,
   "list": [
    {
     "key": "facebook:628058697050691",
