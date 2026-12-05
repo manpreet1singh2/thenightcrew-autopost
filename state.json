@@ -570,8 +570,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8724452",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: Sy Ari da Kid is In “The Dog House” - The Garnette Report",
+     "remoteId": "3889771541187467",
+     "publishedAt": 1796490259137,
+     "permalink": "https://www.facebook.com/reel/3889771541187467/"
     },
     {
      "i": 3,
@@ -580,8 +586,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:40970761",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: All of the Celebrities at Chanel’s 2027 Métiers d’Art Show - L'Officiel Philipp",
+     "remoteId": "1172211038875298",
+     "publishedAt": 1796490267157,
+     "permalink": "https://www.facebook.com/reel/1172211038875298/"
     },
     {
      "i": 4,
@@ -590,8 +602,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7171068",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Oh, the funny Yuk Yuk’s co-founder Mark Breslin has seen - The Globe and Mail",
+     "remoteId": "1130473156482996",
+     "publishedAt": 1796490274411,
+     "permalink": "https://www.facebook.com/reel/1130473156482996/"
     },
     {
      "i": 5,
@@ -600,8 +618,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7866888",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: ‘Best gift ever’: Foolproof buy everyone wants - News.com.au",
+     "remoteId": "1825264595381702",
+     "publishedAt": 1796490281147,
+     "permalink": "https://www.facebook.com/reel/1825264595381702/"
     }
    ],
    "quota": {
@@ -741,7 +765,15 @@
    "pexels:7017799",
    "f825b4d9425c1f2fec008f1ebefa9dfeb24ade48a59b14dcb60f0008780029e9",
    "pexels:7970360",
-   "c234fbb469f68899df585cda014d338316cc5aa4d09e826138ff5e4248df4099"
+   "c234fbb469f68899df585cda014d338316cc5aa4d09e826138ff5e4248df4099",
+   "pexels:8724452",
+   "d99afb18059c6b2fbbf397e9f191ecfdcfaaef7efba2153fc17f121b59f5cbb0",
+   "pexels:40970761",
+   "cae447190107825857b015924eaec7315fb3d6e755c9001f7fb6b35e924c234d",
+   "pexels:7171068",
+   "90501d75bf2c1060c38da85b789eeb1db3b642999375a596537fae35cd5bb986",
+   "pexels:7866888",
+   "db7dce6fc8a77e5069aa6f43e958dcba568390dd3d5c1149235e1b75e09f445a"
   ]
  },
  "discovered": [],
@@ -920,7 +952,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796455691341,
+  "fetchedAt": 1796490224802,
   "list": [
    {
     "key": "facebook:628058697050691",
