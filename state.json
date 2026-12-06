@@ -568,8 +568,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:40969718",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Exclusive! Jaideep Ahlawat: People think I’m intimidating, but I’m actually a chilled-out",
+     "remoteId": "1395245322568324",
+     "publishedAt": 1796541360917,
+     "permalink": "https://www.facebook.com/reel/1395245322568324/"
     },
     {
      "i": 1,
@@ -578,8 +584,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7866848",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: adult women fashion lifestyle",
+     "remoteId": "2660791701035795",
+     "publishedAt": 1796541386287,
+     "permalink": "https://www.facebook.com/reel/2660791701035795/"
     },
     {
      "i": 2,
@@ -767,7 +779,11 @@
    "pexels:7171068",
    "90501d75bf2c1060c38da85b789eeb1db3b642999375a596537fae35cd5bb986",
    "pexels:7866888",
-   "db7dce6fc8a77e5069aa6f43e958dcba568390dd3d5c1149235e1b75e09f445a"
+   "db7dce6fc8a77e5069aa6f43e958dcba568390dd3d5c1149235e1b75e09f445a",
+   "pexels:40969718",
+   "afbd861200a024d47a4219e61911e564938dc3adc429805fb8145553720d994a",
+   "pexels:7866848",
+   "8ddc4ded1c0127a983dc3d7ae51571e057db5626fccde50ed02c53d7bbf0f363"
   ]
  },
  "discovered": [],
@@ -946,7 +962,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796512064180,
+  "fetchedAt": 1796541332223,
   "list": [
    {
     "key": "facebook:628058697050691",
