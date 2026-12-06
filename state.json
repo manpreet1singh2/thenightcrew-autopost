@@ -600,8 +600,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7866904",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: 20 Best Hindi Original Drama Series On Prime Video, Ranked - ScreenRant",
+     "remoteId": "1879434373195061",
+     "publishedAt": 1796576356060,
+     "permalink": "https://www.facebook.com/reel/1879434373195061/"
     },
     {
      "i": 3,
@@ -610,8 +616,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7583274",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: How Elle Fanning’s Asscher-Cut Diamond Engagement Ring Could Bring Back a Rare ",
+     "remoteId": "1492054066225083",
+     "publishedAt": 1796576381994,
+     "permalink": "https://www.facebook.com/reel/1492054066225083/"
     },
     {
      "i": 4,
@@ -620,8 +632,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:26761240",
+     "sourceKind": "stock",
+     "title": "funny comedy people: This Is Good 😂 - Facebook",
+     "remoteId": "4350920085199001",
+     "publishedAt": 1796576408976,
+     "permalink": "https://www.facebook.com/reel/4350920085199001/"
     },
     {
      "i": 5,
@@ -630,8 +648,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:4883924",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Wait, why are women paying more for fashion basics? - IOL",
+     "remoteId": "4557431077846332",
+     "publishedAt": 1796576434750,
+     "permalink": "https://www.facebook.com/reel/4557431077846332/"
     }
    ],
    "quota": {
@@ -783,7 +807,15 @@
    "pexels:40969718",
    "afbd861200a024d47a4219e61911e564938dc3adc429805fb8145553720d994a",
    "pexels:7866848",
-   "8ddc4ded1c0127a983dc3d7ae51571e057db5626fccde50ed02c53d7bbf0f363"
+   "8ddc4ded1c0127a983dc3d7ae51571e057db5626fccde50ed02c53d7bbf0f363",
+   "pexels:7866904",
+   "d7ae51cd78f14de28a721fdea4f67be9eac580845fcf70468e0b93a4d0300350",
+   "pexels:7583274",
+   "19bbb454ce9a9cf562b362d6fc7b67a92dedb0d7f57aa67a5b56132be1f6f5ca",
+   "pexels:26761240",
+   "b227b8bd63cf5aef4ce585cb90c48796f0b591d0a95142e4a73178b5feb67472",
+   "pexels:4883924",
+   "8233c928d0aa1aa1fccf3a806b8ce4acd9d24f6c57aa1e32c199da0d32cfa9af"
   ]
  },
  "discovered": [],
@@ -962,7 +994,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796541332223,
+  "fetchedAt": 1796576326225,
   "list": [
    {
     "key": "facebook:628058697050691",
