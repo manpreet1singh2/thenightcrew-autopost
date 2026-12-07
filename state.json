@@ -592,8 +592,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:5704981",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Dhindora 2 singer Sreerama Chandra opens up on Bhuvan Bam controversy: Comedy is subjecti",
+     "remoteId": "1183181450750690",
+     "publishedAt": 1796629825592,
+     "permalink": "https://www.facebook.com/reel/1183181450750690/"
     },
     {
      "i": 1,
@@ -602,8 +608,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8513154",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Wait, why are women paying more for fashion basics? - IOL",
+     "remoteId": "1145663791578031",
+     "publishedAt": 1796629851928,
+     "permalink": "https://www.facebook.com/reel/1145663791578031/"
     },
     {
      "i": 2,
@@ -803,7 +815,11 @@
    "pexels:26761240",
    "b227b8bd63cf5aef4ce585cb90c48796f0b591d0a95142e4a73178b5feb67472",
    "pexels:4883924",
-   "8233c928d0aa1aa1fccf3a806b8ce4acd9d24f6c57aa1e32c199da0d32cfa9af"
+   "8233c928d0aa1aa1fccf3a806b8ce4acd9d24f6c57aa1e32c199da0d32cfa9af",
+   "pexels:5704981",
+   "89017723e980931acf4abd4430940472d866b02b0e4176eefba9460685f5265b",
+   "pexels:8513154",
+   "d2bcd869e4bab71f2f76b93ba3209f3c2b5d9a34f59865a8d88c7e341783e5ca"
   ]
  },
  "discovered": [],
@@ -982,7 +998,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796598878836,
+  "fetchedAt": 1796629796718,
   "list": [
    {
     "key": "facebook:628058697050691",
