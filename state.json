@@ -1,98 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-01": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796095800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:20218497",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Blair Socci is a Very Funny, Very Real Person - Houston Press",
-     "remoteId": "1098483949910541",
-     "publishedAt": 1796121802799,
-     "permalink": "https://www.facebook.com/reel/1098483949910541/"
-    },
-    {
-     "i": 1,
-     "at": 1796104440000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6974169",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Zara And Kolor Join Forces For A Cross-Category Fashion Collection - BusinessTo",
-     "remoteId": "1157870366821664",
-     "publishedAt": 1796121819704,
-     "permalink": "https://www.facebook.com/reel/1157870366821664/"
-    },
-    {
-     "i": 2,
-     "at": 1796113080000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6624489",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 10 Funniest Episodes Of The Office, Ranked - TVLine",
-     "remoteId": "1115986614632762",
-     "publishedAt": 1796121836195,
-     "permalink": "https://www.facebook.com/reel/1115986614632762/"
-    },
-    {
-     "i": 3,
-     "at": 1796121720000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:40885778",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: Hailey Bieber Shares a New Photo Showing Just How Much Baby Jack Looks Like Dad",
-     "remoteId": "28964188039919977",
-     "publishedAt": 1796121853506,
-     "permalink": "https://www.facebook.com/reel/28964188039919977/"
-    },
-    {
-     "i": 4,
-     "at": 1796130360000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1796139000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-02": {
    "slots": [
     {
@@ -662,6 +570,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-08": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796700600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1796709240000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1796717880000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1796726520000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796735160000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1796743800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -998,7 +974,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796629796718,
+  "fetchedAt": 1796679817976,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1014,5 +990,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-07"
+ "discoveredOn": "2026-12-08"
 }
