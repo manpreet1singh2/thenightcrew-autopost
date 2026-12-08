@@ -1,92 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-02": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796182200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7545943",
-     "sourceKind": "stock",
-     "title": "Funnier Without Forcing It",
-     "remoteId": "2091576864864648",
-     "publishedAt": 1796201346011,
-     "permalink": "https://www.facebook.com/reel/2091576864864648/"
-    },
-    {
-     "i": 1,
-     "at": 1796190840000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:40607656",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Alia Bhatt Lets daughter Raha To Be Loud And Disagree with Adults; Here’s Why -",
-     "remoteId": "2348264235928839",
-     "publishedAt": 1796201367342,
-     "permalink": "https://www.facebook.com/reel/2348264235928839/"
-    },
-    {
-     "i": 2,
-     "at": 1796199480000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:3694929",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: I'm A Celeb viewers hail 'comedy gold' moment between AJ Odudu and Sharky😆 #NewsForY",
-     "remoteId": "2238693510337998",
-     "publishedAt": 1796201373564,
-     "permalink": "https://www.facebook.com/reel/2238693510337998/"
-    },
-    {
-     "i": 3,
-     "at": 1796208120000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 4,
-     "at": 1796216760000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1796225400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-03": {
    "slots": [
     {
@@ -650,6 +564,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-09": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796787000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1796795640000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1796804280000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1796812920000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796821560000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1796830200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -990,7 +972,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796715255645,
+  "fetchedAt": 1796760952353,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1006,5 +988,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-08"
+ "discoveredOn": "2026-12-09"
 }
