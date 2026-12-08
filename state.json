@@ -580,8 +580,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:39320746",
+     "sourceKind": "stock",
+     "title": "funny comedy people: [Back of the Room] Clean comedians are the morning people of standup - Substack",
+     "remoteId": "1459987409584573",
+     "publishedAt": 1796715277680,
+     "permalink": "https://www.facebook.com/reel/1459987409584573/"
     },
     {
      "i": 1,
@@ -590,8 +596,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7971677",
+     "sourceKind": "stock",
+     "title": "Cozy Winter Reading List Inspiration",
+     "remoteId": "1465755425726194",
+     "publishedAt": 1796715292618,
+     "permalink": "https://www.facebook.com/reel/1465755425726194/"
     },
     {
      "i": 2,
@@ -795,7 +807,11 @@
    "pexels:5704981",
    "89017723e980931acf4abd4430940472d866b02b0e4176eefba9460685f5265b",
    "pexels:8513154",
-   "d2bcd869e4bab71f2f76b93ba3209f3c2b5d9a34f59865a8d88c7e341783e5ca"
+   "d2bcd869e4bab71f2f76b93ba3209f3c2b5d9a34f59865a8d88c7e341783e5ca",
+   "pexels:39320746",
+   "b6e4129834cfa567e8f8e11331160e50ed94b24029ac2a2438a326cbdcf3680b",
+   "pexels:7971677",
+   "1bc3bc34df928db51cba35714f778eb9d4759e7f0ec9ab525cfd6e347b044446"
   ]
  },
  "discovered": [],
@@ -974,7 +990,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796679817976,
+  "fetchedAt": 1796715255645,
   "list": [
    {
     "key": "facebook:628058697050691",
