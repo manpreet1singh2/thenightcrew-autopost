@@ -574,8 +574,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8345820",
+     "sourceKind": "stock",
+     "title": "funny comedy people: ‘Up and Atom!’: Sarah Adelman is ‘seriously funny,’ and science communication should be t",
+     "remoteId": "1850582882641414",
+     "publishedAt": 1796794427119,
+     "permalink": "https://www.facebook.com/reel/1850582882641414/"
     },
     {
      "i": 1,
@@ -793,7 +799,9 @@
    "pexels:39320746",
    "b6e4129834cfa567e8f8e11331160e50ed94b24029ac2a2438a326cbdcf3680b",
    "pexels:7971677",
-   "1bc3bc34df928db51cba35714f778eb9d4759e7f0ec9ab525cfd6e347b044446"
+   "1bc3bc34df928db51cba35714f778eb9d4759e7f0ec9ab525cfd6e347b044446",
+   "pexels:8345820",
+   "1b5744ef4f320472504a98f67d23a55d4ba433860976cf6ef3daac38fed5fad5"
   ]
  },
  "discovered": [],
@@ -972,7 +980,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796760952353,
+  "fetchedAt": 1796794405214,
   "list": [
    {
     "key": "facebook:628058697050691",
