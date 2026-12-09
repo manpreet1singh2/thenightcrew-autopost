@@ -1,98 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-03": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796268600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7866853",
-     "sourceKind": "stock",
-     "title": "funny comedy people: 5 Ways to Become Funnier Without Trying So Hard - Next Big Idea Club",
-     "remoteId": "1167320022517001",
-     "publishedAt": 1796296789445,
-     "permalink": "https://www.facebook.com/reel/1167320022517001/"
-    },
-    {
-     "i": 1,
-     "at": 1796277240000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6623883",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: “Date Someone Relevant”: Lakshya Recalls His PR Team Advising Him To Date A Sta",
-     "remoteId": "1687061873067859",
-     "publishedAt": 1796296808782,
-     "permalink": "https://www.facebook.com/reel/1687061873067859/"
-    },
-    {
-     "i": 2,
-     "at": 1796285880000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6625037",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: Panchayat Season 5 Review: A Delightful Comeback That Tickles The Funny Bone And Touc",
-     "remoteId": "1394658525919025",
-     "publishedAt": 1796296814910,
-     "permalink": "https://www.facebook.com/reel/1394658525919025/"
-    },
-    {
-     "i": 3,
-     "at": 1796294520000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8374164",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: SARDINES RUN 🌊 WATCH: Miss Charm Philippines 2026 Apriel Smith shines in her p",
-     "remoteId": "2219455378977835",
-     "publishedAt": 1796296819999,
-     "permalink": "https://www.facebook.com/reel/2219455378977835/"
-    },
-    {
-     "i": 4,
-     "at": 1796303160000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1796311800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-04": {
    "slots": [
     {
@@ -638,6 +546,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-10": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796873400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1796882040000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1796890680000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1796899320000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796907960000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1796916600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -980,7 +956,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796794405214,
+  "fetchedAt": 1796848656459,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -996,5 +972,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-09"
+ "discoveredOn": "2026-12-10"
 }
