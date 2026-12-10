@@ -556,8 +556,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8086624",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Is the podcast boom destroying comedy? - Substack",
+     "remoteId": "2130501867588570",
+     "publishedAt": 1796894709779,
+     "permalink": "https://www.facebook.com/reel/2130501867588570/"
     },
     {
      "i": 1,
@@ -566,8 +572,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:5709671",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: The gifts teens are actually asking for this year, according to shopping editor",
+     "remoteId": "1432671412410312",
+     "publishedAt": 1796894716532,
+     "permalink": "https://www.facebook.com/reel/1432671412410312/"
     },
     {
      "i": 2,
@@ -576,8 +588,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7583314",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: 78 Times People Took Things Literally And It Turned Out To Be Hilarious - Bored Panda",
+     "remoteId": "1441897541013090",
+     "publishedAt": 1796894724534,
+     "permalink": "https://www.facebook.com/reel/1441897541013090/"
     },
     {
      "i": 3,
@@ -777,7 +795,13 @@
    "pexels:7971677",
    "1bc3bc34df928db51cba35714f778eb9d4759e7f0ec9ab525cfd6e347b044446",
    "pexels:8345820",
-   "1b5744ef4f320472504a98f67d23a55d4ba433860976cf6ef3daac38fed5fad5"
+   "1b5744ef4f320472504a98f67d23a55d4ba433860976cf6ef3daac38fed5fad5",
+   "pexels:8086624",
+   "497700d81ae5f8ae0ffed5777313a1604cc4e90bd5ed4f4ed608b8cec5b40b76",
+   "pexels:5709671",
+   "d46ffe07ac003a9b3515b82a4a228b462518ef5db7ac1b1bc927ee8cb40be6da",
+   "pexels:7583314",
+   "3838fc75e343cb1d02ceb70cba72f728c6fefcb4f4e5d52bce189995825520d6"
   ]
  },
  "discovered": [],
@@ -956,7 +980,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796848656459,
+  "fetchedAt": 1796894699399,
   "list": [
    {
     "key": "facebook:628058697050691",
