@@ -1,7 +1,7 @@
 # 📊 TheNightCrew Publishing Dashboard
-_Last update: 11 Dec 2026, 8:47 am IST · auto-refresh har ghante_
+_Last update: 12 Dec 2026, 2:12 am IST · auto-refresh har ghante_
 
-## Aaj (2026-12-11) — target 6
+## Aaj (2026-12-12) — target 6
 | ✅ Published | ⏳ Processing | 🕒 Pending | 🔁 Retry | ❌ Failed | ⏭️ Skipped |
 |---|---|---|---|---|---|
 | 0 | 0 | 6 | 0 | 0 | 0 |

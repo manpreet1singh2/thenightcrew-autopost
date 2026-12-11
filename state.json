@@ -1,110 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-05": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796441400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7017799",
-     "sourceKind": "stock",
-     "title": "funny comedy people: The Secret Diary of Adrian Mole Aged 13 ¾ cast on stepping back into the 80s for the fami",
-     "remoteId": "1709984713847588",
-     "publishedAt": 1796455709494,
-     "permalink": "https://www.facebook.com/reel/1709984713847588/"
-    },
-    {
-     "i": 1,
-     "at": 1796450040000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7970360",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: 55 Gift Ideas for Grandma That Are Just as Special as She Is - Oprah Daily",
-     "remoteId": "1458379509736574",
-     "publishedAt": 1796455719352,
-     "permalink": "https://www.facebook.com/reel/1458379509736574/"
-    },
-    {
-     "i": 2,
-     "at": 1796458680000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8724452",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: Sy Ari da Kid is In “The Dog House” - The Garnette Report",
-     "remoteId": "3889771541187467",
-     "publishedAt": 1796490259137,
-     "permalink": "https://www.facebook.com/reel/3889771541187467/"
-    },
-    {
-     "i": 3,
-     "at": 1796467320000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:40970761",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: All of the Celebrities at Chanel’s 2027 Métiers d’Art Show - L'Officiel Philipp",
-     "remoteId": "1172211038875298",
-     "publishedAt": 1796490267157,
-     "permalink": "https://www.facebook.com/reel/1172211038875298/"
-    },
-    {
-     "i": 4,
-     "at": 1796475960000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7171068",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Oh, the funny Yuk Yuk’s co-founder Mark Breslin has seen - The Globe and Mail",
-     "remoteId": "1130473156482996",
-     "publishedAt": 1796490274411,
-     "permalink": "https://www.facebook.com/reel/1130473156482996/"
-    },
-    {
-     "i": 5,
-     "at": 1796484600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7866888",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: ‘Best gift ever’: Foolproof buy everyone wants - News.com.au",
-     "remoteId": "1825264595381702",
-     "publishedAt": 1796490281147,
-     "permalink": "https://www.facebook.com/reel/1825264595381702/"
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-06": {
    "slots": [
     {
@@ -596,6 +492,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-12": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797046200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1797054840000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1797063480000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797072120000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797080760000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797089400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -944,7 +908,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796959035205,
+  "fetchedAt": 1797021766737,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -960,5 +924,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-11"
+ "discoveredOn": "2026-12-12"
 }
