@@ -1,110 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-04": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796355000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:5704779",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Highly Offensive: A Comedy Show For Thick-Skinned People [FRIDAY Night Edition] - Southla",
-     "remoteId": "2316714492210817",
-     "publishedAt": 1796370493393,
-     "permalink": "https://www.facebook.com/reel/2316714492210817/"
-    },
-    {
-     "i": 1,
-     "at": 1796363640000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7971671",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: ‘The Hunting Wives’ star Malin Akerman on sex as a superpower - New York Post",
-     "remoteId": "1142041458812995",
-     "publishedAt": 1796370516047,
-     "permalink": "https://www.facebook.com/reel/1142041458812995/"
-    },
-    {
-     "i": 2,
-     "at": 1796372280000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6980085",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: Panchayat Season 5 Review: A Delightful Comeback That Tickles The Funny Bone And Touc",
-     "remoteId": "2708745036246019",
-     "publishedAt": 1796403205333,
-     "permalink": "https://www.facebook.com/reel/2708745036246019/"
-    },
-    {
-     "i": 3,
-     "at": 1796380920000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6625009",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: Shania Heart Lomboy: A beauty queen for sustainable fashion - Philstar.com",
-     "remoteId": "2349582605819517",
-     "publishedAt": 1796403212292,
-     "permalink": "https://www.facebook.com/reel/2349582605819517/"
-    },
-    {
-     "i": 4,
-     "at": 1796389560000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8374212",
-     "sourceKind": "stock",
-     "title": "funny comedy people: 27 Golf Comedy Facts That Make Us Wonder What People Find Funny About It - Yahoo",
-     "remoteId": "29234970426123473",
-     "publishedAt": 1796403220407,
-     "permalink": "https://www.facebook.com/reel/29234970426123473/"
-    },
-    {
-     "i": 5,
-     "at": 1796398200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:10198554",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: “Date Someone Relevant”: Lakshya Recalls His PR Team Advising Him To Date A Sta",
-     "remoteId": "2591781501627365",
-     "publishedAt": 1796403228451,
-     "permalink": "https://www.facebook.com/reel/2591781501627365/"
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-05": {
    "slots": [
     {
@@ -632,6 +528,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-11": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1796959800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1796968440000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1796977080000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1796985720000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1796994360000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797003000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -980,7 +944,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1796894699399,
+  "fetchedAt": 1796959035205,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -991,10 +955,10 @@
     "eligible": true,
     "reason": "",
     "stats": {
-     "followers": 5
+     "followers": 6
     }
    }
   ]
  },
- "discoveredOn": "2026-12-10"
+ "discoveredOn": "2026-12-11"
 }
