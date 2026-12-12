@@ -502,8 +502,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:20242966",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Vic Michaelis on how 'Very Important People' has changed in Season 4 - Mashable",
+     "remoteId": "4563639737297079",
+     "publishedAt": 1797073116729,
+     "permalink": "https://www.facebook.com/reel/4563639737297079/"
     },
     {
      "i": 1,
@@ -512,8 +518,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:27390293",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Three shops with Syrian Jewish roots become a teen hub on the Upper East Side -",
+     "remoteId": "1184279403996444",
+     "publishedAt": 1797073133995,
+     "permalink": "https://www.facebook.com/reel/1184279403996444/"
     },
     {
      "i": 2,
@@ -522,8 +534,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:39916219",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: ‘Panchayat’ season 5 wins hearts of the audience - MillenniumPost",
+     "remoteId": "1687029882913363",
+     "publishedAt": 1797073149892,
+     "permalink": "https://www.facebook.com/reel/1687029882913363/"
     },
     {
      "i": 3,
@@ -532,8 +550,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:20218500",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: Inside a Celebration of Indigenous Fashion Design - Elle Canada",
+     "remoteId": "1871285497240012",
+     "publishedAt": 1797073164392,
+     "permalink": "https://www.facebook.com/reel/1871285497240012/"
     },
     {
      "i": 4,
@@ -729,7 +753,15 @@
    "pexels:5709671",
    "d46ffe07ac003a9b3515b82a4a228b462518ef5db7ac1b1bc927ee8cb40be6da",
    "pexels:7583314",
-   "3838fc75e343cb1d02ceb70cba72f728c6fefcb4f4e5d52bce189995825520d6"
+   "3838fc75e343cb1d02ceb70cba72f728c6fefcb4f4e5d52bce189995825520d6",
+   "pexels:20242966",
+   "18268bc503e6d0e70331c23e999143d77459b43a7896f4f0ed9fe2ee37a4a6d3",
+   "pexels:27390293",
+   "cdf5a1bc5166fc1cfb8a10b77772f25d39d81e8ccdeffbade21a6f64247539e2",
+   "pexels:39916219",
+   "587c055c8cbb258c5641d3ff3e9f7211e5bd53b9504ff76f2a38b6291c5d165a",
+   "pexels:20218500",
+   "5218dfe063dca1bfb9875c3379364c79c37f024ceaeaf81c4a71e00e2ecba98b"
   ]
  },
  "discovered": [],
@@ -908,7 +940,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797021766737,
+  "fetchedAt": 1797073093949,
   "list": [
    {
     "key": "facebook:628058697050691",
