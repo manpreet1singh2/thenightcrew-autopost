@@ -1,110 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-06": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796527800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:40969718",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Exclusive! Jaideep Ahlawat: People think I’m intimidating, but I’m actually a chilled-out",
-     "remoteId": "1395245322568324",
-     "publishedAt": 1796541360917,
-     "permalink": "https://www.facebook.com/reel/1395245322568324/"
-    },
-    {
-     "i": 1,
-     "at": 1796536440000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7866848",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: adult women fashion lifestyle",
-     "remoteId": "2660791701035795",
-     "publishedAt": 1796541386287,
-     "permalink": "https://www.facebook.com/reel/2660791701035795/"
-    },
-    {
-     "i": 2,
-     "at": 1796545080000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7866904",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 20 Best Hindi Original Drama Series On Prime Video, Ranked - ScreenRant",
-     "remoteId": "1879434373195061",
-     "publishedAt": 1796576356060,
-     "permalink": "https://www.facebook.com/reel/1879434373195061/"
-    },
-    {
-     "i": 3,
-     "at": 1796553720000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7583274",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: How Elle Fanning’s Asscher-Cut Diamond Engagement Ring Could Bring Back a Rare ",
-     "remoteId": "1492054066225083",
-     "publishedAt": 1796576381994,
-     "permalink": "https://www.facebook.com/reel/1492054066225083/"
-    },
-    {
-     "i": 4,
-     "at": 1796562360000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:26761240",
-     "sourceKind": "stock",
-     "title": "funny comedy people: This Is Good 😂 - Facebook",
-     "remoteId": "4350920085199001",
-     "publishedAt": 1796576408976,
-     "permalink": "https://www.facebook.com/reel/4350920085199001/"
-    },
-    {
-     "i": 5,
-     "at": 1796571000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:4883924",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Wait, why are women paying more for fashion basics? - IOL",
-     "remoteId": "4557431077846332",
-     "publishedAt": 1796576434750,
-     "permalink": "https://www.facebook.com/reel/4557431077846332/"
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-07": {
    "slots": [
     {
@@ -584,6 +480,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-13": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797132600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1797141240000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1797149880000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797158520000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797167160000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797175800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -940,7 +904,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797073093949,
+  "fetchedAt": 1797129907073,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -956,5 +920,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-12"
+ "discoveredOn": "2026-12-13"
 }
