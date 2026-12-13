@@ -490,8 +490,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:3694915",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Comedy Wildlife Awards 2026: Funniest animals worldwide - DW.com",
+     "remoteId": "1199101449319483",
+     "publishedAt": 1797182713399,
+     "permalink": "https://www.facebook.com/reel/1199101449319483/"
     },
     {
      "i": 1,
@@ -500,8 +506,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:16916660",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Supermodel Jerry Hall, 70, Hit The Runway For The First Time In Decades With A ",
+     "remoteId": "1191319123336033",
+     "publishedAt": 1797182723105,
+     "permalink": "https://www.facebook.com/reel/1191319123336033/"
     },
     {
      "i": 2,
@@ -510,8 +522,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7080926",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: #lol #relatable #relatable what - NewsBreak: Local News & Alerts",
+     "remoteId": "1833307902131808",
+     "publishedAt": 1797182731005,
+     "permalink": "https://www.facebook.com/reel/1833307902131808/"
     },
     {
      "i": 3,
@@ -520,8 +538,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:3694919",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: Kapuso female celebrities who make every photoshoot look editorial | GMA Entert",
+     "remoteId": "1161407326481844",
+     "publishedAt": 1797182739412,
+     "permalink": "https://www.facebook.com/reel/1161407326481844/"
     },
     {
      "i": 4,
@@ -725,7 +749,15 @@
    "pexels:39916219",
    "587c055c8cbb258c5641d3ff3e9f7211e5bd53b9504ff76f2a38b6291c5d165a",
    "pexels:20218500",
-   "5218dfe063dca1bfb9875c3379364c79c37f024ceaeaf81c4a71e00e2ecba98b"
+   "5218dfe063dca1bfb9875c3379364c79c37f024ceaeaf81c4a71e00e2ecba98b",
+   "pexels:3694915",
+   "07c13ae71409c4c99a387ca3cbecd4b585fbeec4406febc57b76d8f4b991a21c",
+   "pexels:16916660",
+   "4218d727b43d0f5438bd81c4f1a96ce8b8b49d94b91871ebf5cbf5c1229f14e2",
+   "pexels:7080926",
+   "3081a69f58ae90ec3f100eccf6c597070f1af4e6e83fe3667c8fc40c61d021ee",
+   "pexels:3694919",
+   "ba678daabea1dc1a1cc918a6d00388ef8bb0d2e5ec80fa1edfd5414361b55c33"
   ]
  },
  "discovered": [],
@@ -904,7 +936,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797129907073,
+  "fetchedAt": 1797182703354,
   "list": [
    {
     "key": "facebook:628058697050691",
