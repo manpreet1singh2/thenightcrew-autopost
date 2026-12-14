@@ -1,86 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-07": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796614200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:5704981",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Dhindora 2 singer Sreerama Chandra opens up on Bhuvan Bam controversy: Comedy is subjecti",
-     "remoteId": "1183181450750690",
-     "publishedAt": 1796629825592,
-     "permalink": "https://www.facebook.com/reel/1183181450750690/"
-    },
-    {
-     "i": 1,
-     "at": 1796622840000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8513154",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Wait, why are women paying more for fashion basics? - IOL",
-     "remoteId": "1145663791578031",
-     "publishedAt": 1796629851928,
-     "permalink": "https://www.facebook.com/reel/1145663791578031/"
-    },
-    {
-     "i": 2,
-     "at": 1796631480000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 3,
-     "at": 1796640120000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 4,
-     "at": 1796648760000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1796657400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-08": {
    "slots": [
     {
@@ -572,6 +492,86 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-14": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797219000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6816120",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud - BBC",
+     "remoteId": "1666437937666771",
+     "publishedAt": 1797234143282,
+     "permalink": "https://www.facebook.com/reel/1666437937666771/"
+    },
+    {
+     "i": 1,
+     "at": 1797227640000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8374210",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: The biggest 2027 lifestyle trends: From bold fashion to hobby holidays - IOL",
+     "remoteId": "1484696283813123",
+     "publishedAt": 1797234150358,
+     "permalink": "https://www.facebook.com/reel/1484696283813123/"
+    },
+    {
+     "i": 2,
+     "at": 1797236280000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797244920000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797253560000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797262200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -757,7 +757,11 @@
    "pexels:7080926",
    "3081a69f58ae90ec3f100eccf6c597070f1af4e6e83fe3667c8fc40c61d021ee",
    "pexels:3694919",
-   "ba678daabea1dc1a1cc918a6d00388ef8bb0d2e5ec80fa1edfd5414361b55c33"
+   "ba678daabea1dc1a1cc918a6d00388ef8bb0d2e5ec80fa1edfd5414361b55c33",
+   "pexels:6816120",
+   "c5f608428064699d680419b89f01b392dfb64d8620ca97b4639312676513a420",
+   "pexels:8374210",
+   "83dfbd4baecd65b61f177f3355c9bbb83ee9ec5fe6d754035cb37fbbdd6bc484"
   ]
  },
  "discovered": [],
@@ -936,7 +940,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797182703354,
+  "fetchedAt": 1797234131904,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -952,5 +956,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-13"
+ "discoveredOn": "2026-12-14"
 }
