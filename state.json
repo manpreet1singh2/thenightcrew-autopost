@@ -1,92 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-10": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796873400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8086624",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Is the podcast boom destroying comedy? - Substack",
-     "remoteId": "2130501867588570",
-     "publishedAt": 1796894709779,
-     "permalink": "https://www.facebook.com/reel/2130501867588570/"
-    },
-    {
-     "i": 1,
-     "at": 1796882040000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:5709671",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: The gifts teens are actually asking for this year, according to shopping editor",
-     "remoteId": "1432671412410312",
-     "publishedAt": 1796894716532,
-     "permalink": "https://www.facebook.com/reel/1432671412410312/"
-    },
-    {
-     "i": 2,
-     "at": 1796890680000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7583314",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 78 Times People Took Things Literally And It Turned Out To Be Hilarious - Bored Panda",
-     "remoteId": "1441897541013090",
-     "publishedAt": 1796894724534,
-     "permalink": "https://www.facebook.com/reel/1441897541013090/"
-    },
-    {
-     "i": 3,
-     "at": 1796899320000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 4,
-     "at": 1796907960000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1796916600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-11": {
    "slots": [
     {
@@ -584,6 +498,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-17": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797478200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1797486840000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1797495480000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797504120000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797512760000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797521400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -962,7 +944,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797423280692,
+  "fetchedAt": 1797457139096,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -978,5 +960,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-16"
+ "discoveredOn": "2026-12-17"
 }
