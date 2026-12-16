@@ -1,80 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-09": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1796787000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8345820",
-     "sourceKind": "stock",
-     "title": "funny comedy people: ‘Up and Atom!’: Sarah Adelman is ‘seriously funny,’ and science communication should be t",
-     "remoteId": "1850582882641414",
-     "publishedAt": 1796794427119,
-     "permalink": "https://www.facebook.com/reel/1850582882641414/"
-    },
-    {
-     "i": 1,
-     "at": 1796795640000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 2,
-     "at": 1796804280000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 3,
-     "at": 1796812920000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 4,
-     "at": 1796821560000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1796830200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-10": {
    "slots": [
     {
@@ -566,6 +492,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-16": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797391800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1797400440000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1797409080000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797417720000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797426360000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797435000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -936,7 +930,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797310573208,
+  "fetchedAt": 1797382883686,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -952,5 +946,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-15"
+ "discoveredOn": "2026-12-16"
 }
