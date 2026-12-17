@@ -556,8 +556,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:28495837",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: How Do You Updo? Holiday Hair Inspiration, See on Stylish Women Across New York",
+     "remoteId": "1164214859347999",
+     "publishedAt": 1797524840794,
+     "permalink": "https://www.facebook.com/reel/1164214859347999/"
     },
     {
      "i": 4,
@@ -566,8 +572,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6118727",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Every Movie Fan Needs to Watch HBO’s 216 Minute Documentary About 1 Iconic Performer - Co",
+     "remoteId": "1032664399886120",
+     "publishedAt": 1797524849433,
+     "permalink": "https://www.facebook.com/reel/1032664399886120/"
     },
     {
      "i": 5,
@@ -576,8 +588,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8156761",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Danielle Summer - www.women.com",
+     "remoteId": "1214661154842422",
+     "publishedAt": 1797524856484,
+     "permalink": "https://www.facebook.com/reel/1214661154842422/"
     }
    ],
    "quota": {
@@ -789,7 +807,13 @@
    "pexels:20071847",
    "a138b6b807614e7c58a4b3de9d8817cfe8201bac31b6fccc4e34d5b7553e41fb",
    "pexels:8478666",
-   "f2f63402b57fd33b456350d01604f7890d825d78d51b461ae64d6e1b278146f3"
+   "f2f63402b57fd33b456350d01604f7890d825d78d51b461ae64d6e1b278146f3",
+   "pexels:28495837",
+   "9eca073a08ca974dbc83b6d4127109b83a4d202ccdc13b4ff70d0fbacc0ba1bf",
+   "pexels:6118727",
+   "990d0239d14541eed150c10ffec8ae4b97340d4d865777e3b2ef6046bad6fe03",
+   "pexels:8156761",
+   "8602c9cd93329ba7cf73f084a0da7ab1962e4d158cb4b8ae3accabf061360d1f"
   ]
  },
  "discovered": [],
@@ -968,7 +992,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797500219926,
+  "fetchedAt": 1797524831176,
   "list": [
    {
     "key": "facebook:628058697050691",
