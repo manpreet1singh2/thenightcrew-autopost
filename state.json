@@ -508,8 +508,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7017770",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Comedy Wildlife Awards 2026: Funniest animals worldwide - DW.com",
+     "remoteId": "1778179936574916",
+     "publishedAt": 1797500234850,
+     "permalink": "https://www.facebook.com/reel/1778179936574916/"
     },
     {
      "i": 1,
@@ -518,8 +524,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:20071847",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: 2027 fashion trends for men and women – what to shop next - Rest Less",
+     "remoteId": "1554661583161254",
+     "publishedAt": 1797500245655,
+     "permalink": "https://www.facebook.com/reel/1554661583161254/"
     },
     {
      "i": 2,
@@ -528,8 +540,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8478666",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: Snapchat Puts Reality of Christmas up in Lights — LBB - LBB - Little Black Book",
+     "remoteId": "2275933459686994",
+     "publishedAt": 1797500255793,
+     "permalink": "https://www.facebook.com/reel/2275933459686994/"
     },
     {
      "i": 3,
@@ -765,7 +783,13 @@
    "pexels:8431974",
    "1761f17f5b60b01edbf2f7b4ca88cb10773e778f3815c7038abf99a8bef4aa4c",
    "pexels:8542031",
-   "f7b1befd3c06b477ff6400310c23e84f788ad31937dade0786a1de589296444e"
+   "f7b1befd3c06b477ff6400310c23e84f788ad31937dade0786a1de589296444e",
+   "pexels:7017770",
+   "bf0ada31839f0858c244e8eac412379c230d6c2be1a0c1fed30270079f917649",
+   "pexels:20071847",
+   "a138b6b807614e7c58a4b3de9d8817cfe8201bac31b6fccc4e34d5b7553e41fb",
+   "pexels:8478666",
+   "f2f63402b57fd33b456350d01604f7890d825d78d51b461ae64d6e1b278146f3"
   ]
  },
  "discovered": [],
@@ -944,7 +968,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797473667564,
+  "fetchedAt": 1797500219926,
   "list": [
    {
     "key": "facebook:628058697050691",
