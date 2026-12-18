@@ -544,8 +544,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:28542303",
+     "sourceKind": "stock",
+     "title": "funny comedy people: This Instagram Account Shares 97 Memes That Are Just The Right Amount Of Funny And Relata",
+     "remoteId": "1197715992658845",
+     "publishedAt": 1797575269861,
+     "permalink": "https://www.facebook.com/reel/1197715992658845/"
     },
     {
      "i": 1,
@@ -554,8 +560,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7017759",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Over 50? A Stylist Says These 5 Dated Winter Trends Could Age Your Look—Rich-Lo",
+     "remoteId": "1156596123675785",
+     "publishedAt": 1797575275885,
+     "permalink": "https://www.facebook.com/reel/1156596123675785/"
     },
     {
      "i": 2,
@@ -813,7 +825,11 @@
    "pexels:6118727",
    "990d0239d14541eed150c10ffec8ae4b97340d4d865777e3b2ef6046bad6fe03",
    "pexels:8156761",
-   "8602c9cd93329ba7cf73f084a0da7ab1962e4d158cb4b8ae3accabf061360d1f"
+   "8602c9cd93329ba7cf73f084a0da7ab1962e4d158cb4b8ae3accabf061360d1f",
+   "pexels:28542303",
+   "3de3c9787d8ce77cac531dd854f77bdf5cd23c6b53cfdc2c2ef50afd0e690469",
+   "pexels:7017759",
+   "8ccd5dd3fa503255eea3904c19056f9c0569fc875e51b2972d43c2cc5294ca76"
   ]
  },
  "discovered": [],
@@ -992,7 +1008,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797553734566,
+  "fetchedAt": 1797575259703,
   "list": [
    {
     "key": "facebook:628058697050691",
