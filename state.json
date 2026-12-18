@@ -1,98 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-12": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797046200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:20242966",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Vic Michaelis on how 'Very Important People' has changed in Season 4 - Mashable",
-     "remoteId": "4563639737297079",
-     "publishedAt": 1797073116729,
-     "permalink": "https://www.facebook.com/reel/4563639737297079/"
-    },
-    {
-     "i": 1,
-     "at": 1797054840000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:27390293",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Three shops with Syrian Jewish roots become a teen hub on the Upper East Side -",
-     "remoteId": "1184279403996444",
-     "publishedAt": 1797073133995,
-     "permalink": "https://www.facebook.com/reel/1184279403996444/"
-    },
-    {
-     "i": 2,
-     "at": 1797063480000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:39916219",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: ‘Panchayat’ season 5 wins hearts of the audience - MillenniumPost",
-     "remoteId": "1687029882913363",
-     "publishedAt": 1797073149892,
-     "permalink": "https://www.facebook.com/reel/1687029882913363/"
-    },
-    {
-     "i": 3,
-     "at": 1797072120000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:20218500",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: Inside a Celebration of Indigenous Fashion Design - Elle Canada",
-     "remoteId": "1871285497240012",
-     "publishedAt": 1797073164392,
-     "permalink": "https://www.facebook.com/reel/1871285497240012/"
-    },
-    {
-     "i": 4,
-     "at": 1797080760000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1797089400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-13": {
    "slots": [
     {
@@ -632,6 +540,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-19": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797651000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1797659640000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1797668280000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797676920000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797685560000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797694200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -1032,7 +1008,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797601506104,
+  "fetchedAt": 1797619604557,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1048,5 +1024,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-18"
+ "discoveredOn": "2026-12-19"
 }
