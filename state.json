@@ -576,8 +576,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7729003",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: 25 Best K-Dramas and Korean Movies of 2026 - Rolling Stone India",
+     "remoteId": "1560949089190247",
+     "publishedAt": 1797601515680,
+     "permalink": "https://www.facebook.com/reel/1560949089190247/"
     },
     {
      "i": 3,
@@ -586,8 +592,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8515955",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: The Best Albums You and Your Spotify Twin Might Have Loved in 2026 - ELLE",
+     "remoteId": "1150755247734066",
+     "publishedAt": 1797601522799,
+     "permalink": "https://www.facebook.com/reel/1150755247734066/"
     },
     {
      "i": 4,
@@ -596,8 +608,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8057188",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Ron Funches Is A HUGE Wrestling Fan! Danhausen, John Cena, Stone Cold, His GCW Match - Ch",
+     "remoteId": "1196320116698180",
+     "publishedAt": 1797601535449,
+     "permalink": "https://www.facebook.com/reel/1196320116698180/"
     },
     {
      "i": 5,
@@ -829,7 +847,13 @@
    "pexels:28542303",
    "3de3c9787d8ce77cac531dd854f77bdf5cd23c6b53cfdc2c2ef50afd0e690469",
    "pexels:7017759",
-   "8ccd5dd3fa503255eea3904c19056f9c0569fc875e51b2972d43c2cc5294ca76"
+   "8ccd5dd3fa503255eea3904c19056f9c0569fc875e51b2972d43c2cc5294ca76",
+   "pexels:7729003",
+   "cca0f4b2accb65dd611f44dff457f18fa8ef088aed73e5b0ece9db6bb86595c6",
+   "pexels:8515955",
+   "6c980e53ea6a35044dbba115d96f754812e76edd7784e31a409e2b2823dfd3d5",
+   "pexels:8057188",
+   "e507f9b3d4b892d70beac0f48178021e96e4cba4ac7fb3426a7bd92f184c171a"
   ]
  },
  "discovered": [],
@@ -1008,7 +1032,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797575259703,
+  "fetchedAt": 1797601506104,
   "list": [
    {
     "key": "facebook:628058697050691",
