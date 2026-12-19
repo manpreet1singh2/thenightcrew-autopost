@@ -1,98 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-13": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797132600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:3694915",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Comedy Wildlife Awards 2026: Funniest animals worldwide - DW.com",
-     "remoteId": "1199101449319483",
-     "publishedAt": 1797182713399,
-     "permalink": "https://www.facebook.com/reel/1199101449319483/"
-    },
-    {
-     "i": 1,
-     "at": 1797141240000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:16916660",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Supermodel Jerry Hall, 70, Hit The Runway For The First Time In Decades With A ",
-     "remoteId": "1191319123336033",
-     "publishedAt": 1797182723105,
-     "permalink": "https://www.facebook.com/reel/1191319123336033/"
-    },
-    {
-     "i": 2,
-     "at": 1797149880000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7080926",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: #lol #relatable #relatable what - NewsBreak: Local News & Alerts",
-     "remoteId": "1833307902131808",
-     "publishedAt": 1797182731005,
-     "permalink": "https://www.facebook.com/reel/1833307902131808/"
-    },
-    {
-     "i": 3,
-     "at": 1797158520000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:3694919",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: Kapuso female celebrities who make every photoshoot look editorial | GMA Entert",
-     "remoteId": "1161407326481844",
-     "publishedAt": 1797182739412,
-     "permalink": "https://www.facebook.com/reel/1161407326481844/"
-    },
-    {
-     "i": 4,
-     "at": 1797167160000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1797175800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-14": {
    "slots": [
     {
@@ -643,6 +551,74 @@
     "youtubeUnits": 0,
     "instagram": {}
    }
+  },
+  "2026-12-20": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797737400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1797746040000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1797754680000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797763320000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797771960000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797780600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {}
+   }
   }
  },
  "posted": {
@@ -1059,7 +1035,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797704160456,
+  "fetchedAt": 1797717593551,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1075,5 +1051,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-19"
+ "discoveredOn": "2026-12-20"
 }
