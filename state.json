@@ -582,8 +582,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8628287",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: 67 Relatable Parenting Memes To Remind You That You’re Not Alone Raising These Goblin",
+     "remoteId": "1419635753456561",
+     "publishedAt": 1797688888728,
+     "permalink": "https://www.facebook.com/reel/1419635753456561/"
     },
     {
      "i": 3,
@@ -592,8 +598,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8478619",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: women beauty fashion portrait",
+     "remoteId": "29596137296682005",
+     "publishedAt": 1797688897386,
+     "permalink": "https://www.facebook.com/reel/29596137296682005/"
     },
     {
      "i": 4,
@@ -602,8 +614,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:40971139",
+     "sourceKind": "stock",
+     "title": "funny comedy people: funny comedy people",
+     "remoteId": "1681166603480185",
+     "publishedAt": 1797688905619,
+     "permalink": "https://www.facebook.com/reel/1681166603480185/"
     },
     {
      "i": 5,
@@ -845,7 +863,13 @@
    "pexels:4650063",
    "0a78cd4a9742ed2f75d1c1ac5baa11c79dd4e9ffe7be4abc119c7eb3c920e6e4",
    "pexels:3694928",
-   "32c4f1ae20b3c09e7c96af57211dc0d37b224bceb8dbb3ff001080eee743af72"
+   "32c4f1ae20b3c09e7c96af57211dc0d37b224bceb8dbb3ff001080eee743af72",
+   "pexels:8628287",
+   "81e4d3743159ecebc544fa153fbe87e70f83a24511d3fdb5551b988ce68c38bb",
+   "pexels:8478619",
+   "508c8b9a192c3ceef72e7155052f7029ba976dea452db259966563c0c45c4bde",
+   "pexels:40971139",
+   "c3c584ccbfbecf9a42a439a5ca937e16e086322ca430fd221f978a6720715b02"
   ]
  },
  "discovered": [],
@@ -1024,7 +1048,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797666295483,
+  "fetchedAt": 1797688876378,
   "list": [
    {
     "key": "facebook:628058697050691",

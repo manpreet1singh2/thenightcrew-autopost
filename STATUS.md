@@ -1,24 +1,24 @@
 # 📊 TheNightCrew Publishing Dashboard
-_Last update: 19 Dec 2026, 1:15 pm IST · auto-refresh har ghante_
+_Last update: 19 Dec 2026, 7:31 pm IST · auto-refresh har ghante_
 
 ## Aaj (2026-12-19) — target 6
 | ✅ Published | ⏳ Processing | 🕒 Pending | 🔁 Retry | ❌ Failed | ⏭️ Skipped |
 |---|---|---|---|---|---|
-| 2 | 0 | 4 | 0 | 0 | 0 |
+| 5 | 0 | 1 | 0 | 0 | 0 |
 
 ## Connected accounts
 | Platform | Account | Eligible | Followers / Subs | Aaj published |
 |---|---|---|---|---|
-| facebook | The night crew | ✅ | 6 | 2 |
+| facebook | The night crew | ✅ | 6 | 5 |
 
 ## Schedule (aaj)
 | # | Time (IST) | Channel | Status | Content | Link / Error |
 |---|---|---|---|---|---|
 | 1 | 9:00 am | The night crew | ✅ published | pexels:4650063 | https://www.facebook.com/reel/4651017978508950/ |
 | 2 | 11:24 am | The night crew | ✅ published | pexels:3694928 | https://www.facebook.com/reel/1717669393193882/ |
-| 3 | 1:48 pm | The night crew | 🕒 pending | – |  |
-| 4 | 4:12 pm | The night crew | 🕒 pending | – |  |
-| 5 | 6:36 pm | The night crew | 🕒 pending | – |  |
+| 3 | 1:48 pm | The night crew | ✅ published | pexels:8628287 | https://www.facebook.com/reel/1419635753456561/ |
+| 4 | 4:12 pm | The night crew | ✅ published | pexels:8478619 | https://www.facebook.com/reel/29596137296682005/ |
+| 5 | 6:36 pm | The night crew | ✅ published | pexels:40971139 | https://www.facebook.com/reel/1681166603480185/ |
 | 6 | 9:00 pm | The night crew | 🕒 pending | – |  |
 
 ## Quota (aaj)
