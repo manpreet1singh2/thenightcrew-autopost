@@ -550,8 +550,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:4650063",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Irene Tu finds humor in everyday life - The Maui News",
+     "remoteId": "4651017978508950",
+     "publishedAt": 1797666306081,
+     "permalink": "https://www.facebook.com/reel/4651017978508950/"
     },
     {
      "i": 1,
@@ -560,8 +566,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:3694928",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: The Best Workout Clothes for Women of 2026, Tested by Fitness Experts and Style",
+     "remoteId": "1717669393193882",
+     "publishedAt": 1797666312317,
+     "permalink": "https://www.facebook.com/reel/1717669393193882/"
     },
     {
      "i": 2,
@@ -829,7 +841,11 @@
    "pexels:8515955",
    "6c980e53ea6a35044dbba115d96f754812e76edd7784e31a409e2b2823dfd3d5",
    "pexels:8057188",
-   "e507f9b3d4b892d70beac0f48178021e96e4cba4ac7fb3426a7bd92f184c171a"
+   "e507f9b3d4b892d70beac0f48178021e96e4cba4ac7fb3426a7bd92f184c171a",
+   "pexels:4650063",
+   "0a78cd4a9742ed2f75d1c1ac5baa11c79dd4e9ffe7be4abc119c7eb3c920e6e4",
+   "pexels:3694928",
+   "32c4f1ae20b3c09e7c96af57211dc0d37b224bceb8dbb3ff001080eee743af72"
   ]
  },
  "discovered": [],
@@ -1008,7 +1024,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797645543607,
+  "fetchedAt": 1797666295483,
   "list": [
    {
     "key": "facebook:628058697050691",
