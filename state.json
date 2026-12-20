@@ -625,8 +625,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7812622",
+     "sourceKind": "stock",
+     "title": "funny comedy people: 62 Posts Reveal How Some Husbands Blame Their Wives For The Most Ridiculous Everyday Prob",
+     "remoteId": "3191069534586769",
+     "publishedAt": 1797786718942,
+     "permalink": "https://www.facebook.com/reel/3191069534586769/"
     },
     {
      "i": 5,
@@ -635,13 +641,24 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7679961",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: The Most Beautiful Female Korean Influencers - Ranker",
+     "remoteId": "4629011200713530",
+     "publishedAt": 1797786727296,
+     "permalink": "https://www.facebook.com/reel/4629011200713530/"
     }
    ],
    "quota": {
     "youtubeUnits": 0,
-    "instagram": {}
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
    }
   }
  },
@@ -884,7 +901,11 @@
    "pexels:29194034",
    "fd9a1920422af4bf5a131be24d743ce76f403282f21f1c59d7e9b31ed64d7784",
    "pexels:4650152",
-   "50be06d70719879cd3506a4ce8f1a0b2028d901dba4d72ddb317d067473a4ac8"
+   "50be06d70719879cd3506a4ce8f1a0b2028d901dba4d72ddb317d067473a4ac8",
+   "pexels:7812622",
+   "a808b86fd9d3309fd24c4ef11b1c41d3d817fd4ba722db4544b4ac6617ac7c59",
+   "pexels:7679961",
+   "3824f7d12801f7ea6cb691eea01e897c7a2c949c62504903fae59ae290ace57e"
   ]
  },
  "discovered": [],
@@ -1067,7 +1088,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797768020713,
+  "fetchedAt": 1797786708131,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1079,6 +1100,19 @@
     "reason": "",
     "stats": {
      "followers": 6
+    }
+   },
+   {
+    "key": "instagram:17841441874871503",
+    "platform": "instagram",
+    "id": "17841441874871503",
+    "name": "@thenightcrew.club",
+    "page": "The night crew",
+    "eligible": true,
+    "reason": "",
+    "stats": {
+     "followers": 50,
+     "media": 122
     }
    }
   ]
