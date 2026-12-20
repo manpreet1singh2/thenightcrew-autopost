@@ -561,8 +561,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8431533",
+     "sourceKind": "stock",
+     "title": "funny comedy people: The Secret Life of… Max Verstappen - Formula 1",
+     "remoteId": "1714647447021307",
+     "publishedAt": 1797746798127,
+     "permalink": "https://www.facebook.com/reel/1714647447021307/"
     },
     {
      "i": 1,
@@ -571,8 +577,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7114569",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Skip the Stuff: These Experiential Gifts Will Create Main-Character Memories (N",
+     "remoteId": "1620905479805874",
+     "publishedAt": 1797746804731,
+     "permalink": "https://www.facebook.com/reel/1620905479805874/"
     },
     {
      "i": 2,
@@ -852,7 +864,11 @@
    "pexels:40971139",
    "c3c584ccbfbecf9a42a439a5ca937e16e086322ca430fd221f978a6720715b02",
    "pexels:4650362",
-   "f6767c9829f7f15295d293596b47934b64bb4f9e468e0621c1e6974814bd8b35"
+   "f6767c9829f7f15295d293596b47934b64bb4f9e468e0621c1e6974814bd8b35",
+   "pexels:8431533",
+   "c421ae33b8c43f0204556c36a8535c97bffc06a8931bb4f08984dfe8dd24c709",
+   "pexels:7114569",
+   "783ce7e19fccb6837593755ce91abddc73fa853255dabb6d0449c4fc00f93cca"
   ]
  },
  "discovered": [],
@@ -1035,7 +1051,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797727639428,
+  "fetchedAt": 1797746788053,
   "list": [
    {
     "key": "facebook:628058697050691",
