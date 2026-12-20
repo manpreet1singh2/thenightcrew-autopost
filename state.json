@@ -1,86 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-14": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797219000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6816120",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud - BBC",
-     "remoteId": "1666437937666771",
-     "publishedAt": 1797234143282,
-     "permalink": "https://www.facebook.com/reel/1666437937666771/"
-    },
-    {
-     "i": 1,
-     "at": 1797227640000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8374210",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: The biggest 2027 lifestyle trends: From bold fashion to hobby holidays - IOL",
-     "remoteId": "1484696283813123",
-     "publishedAt": 1797234150358,
-     "permalink": "https://www.facebook.com/reel/1484696283813123/"
-    },
-    {
-     "i": 2,
-     "at": 1797236280000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 3,
-     "at": 1797244920000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 4,
-     "at": 1797253560000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1797262200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-15": {
    "slots": [
     {
@@ -660,6 +580,79 @@
      }
     }
    }
+  },
+  "2026-12-21": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797823800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1797832440000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1797841080000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797849720000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797858360000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797867000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1088,7 +1081,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797786708131,
+  "fetchedAt": 1797802059362,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1117,5 +1110,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-20"
+ "discoveredOn": "2026-12-21"
 }
