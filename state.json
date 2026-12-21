@@ -1,80 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-15": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797305400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:28379486",
-     "sourceKind": "stock",
-     "title": "funny comedy people: The 2026 Comedy Wildlife Photo Winners Are Here (34 Best Pics) - Bored Panda",
-     "remoteId": "1689805276172182",
-     "publishedAt": 1797310587566,
-     "permalink": "https://www.facebook.com/reel/1689805276172182/"
-    },
-    {
-     "i": 1,
-     "at": 1797314040000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 2,
-     "at": 1797322680000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 3,
-     "at": 1797331320000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 4,
-     "at": 1797339960000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1797348600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-16": {
    "slots": [
     {
@@ -671,6 +597,79 @@
      }
     }
    }
+  },
+  "2026-12-22": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797910200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1797918840000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1797927480000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1797936120000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1797944760000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1797953400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1105,7 +1104,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797842680816,
+  "fetchedAt": 1797879061657,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1134,5 +1133,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-21"
+ "discoveredOn": "2026-12-22"
 }
