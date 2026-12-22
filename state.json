@@ -1,98 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-16": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797391800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6781907",
-     "sourceKind": "stock",
-     "title": "funny comedy people: This comedy professor teaches students to be funnier - Science News Explores",
-     "remoteId": "1191279737170929",
-     "publishedAt": 1797423291157,
-     "permalink": "https://www.facebook.com/reel/1191279737170929/"
-    },
-    {
-     "i": 1,
-     "at": 1797400440000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7203135",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Kareena Kapoor channels boss woman energy in black skirt suit and 22-carat emer",
-     "remoteId": "2069873773688062",
-     "publishedAt": 1797423297899,
-     "permalink": "https://www.facebook.com/reel/2069873773688062/"
-    },
-    {
-     "i": 2,
-     "at": 1797409080000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8431974",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: D is for Done: MR D has your back when real life happens - Bizcommunity",
-     "remoteId": "1482754343296125",
-     "publishedAt": 1797423305561,
-     "permalink": "https://www.facebook.com/reel/1482754343296125/"
-    },
-    {
-     "i": 3,
-     "at": 1797417720000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8542031",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: women beauty fashion portrait",
-     "remoteId": "1815140936451870",
-     "publishedAt": 1797423313224,
-     "permalink": "https://www.facebook.com/reel/1815140936451870/"
-    },
-    {
-     "i": 4,
-     "at": 1797426360000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1797435000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-17": {
    "slots": [
     {
@@ -706,6 +614,79 @@
      }
     }
    }
+  },
+  "2026-12-23": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1797996600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798005240000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798013880000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798022520000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798031160000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798039800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1152,7 +1133,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797957496683,
+  "fetchedAt": 1797976372573,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1181,5 +1162,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-22"
+ "discoveredOn": "2026-12-23"
 }
