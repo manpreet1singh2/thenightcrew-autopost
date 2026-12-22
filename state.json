@@ -607,8 +607,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:4649850",
+     "sourceKind": "stock",
+     "title": "funny comedy people: 89 Absurdly Unexpected Memes For People Who Have Given Up Trying To Explain Their Sense O",
+     "remoteId": "1823153895419516",
+     "publishedAt": 1797929074991,
+     "permalink": "https://www.facebook.com/reel/1823153895419516/"
     },
     {
      "i": 1,
@@ -617,8 +623,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:41306120",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Women in their 30s, 40s, 50s and 60s share the bathers making them feel bloody ",
+     "remoteId": "1486975096162359",
+     "publishedAt": 1797929085560,
+     "permalink": "https://www.facebook.com/reel/1486975096162359/"
     },
     {
      "i": 2,
@@ -627,8 +639,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:4650359",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: 25 Relatable And Trending Spongebob Memes For Every Situation - Yahoo News Singapore",
+     "remoteId": "961881950223365",
+     "publishedAt": 1797929094064,
+     "permalink": "https://www.facebook.com/reel/961881950223365/"
     },
     {
      "i": 3,
@@ -921,7 +939,13 @@
    "pexels:7569393",
    "7f7cae10dd1894f55de54ad4ff60d48c5ae29ad2b24beab7b6db4eaad207a5ad",
    "pexels:4650487",
-   "c5c09a2f2645f04dc1b191e2a7331a372671e1b232e270a538a3b14436fd54e1"
+   "c5c09a2f2645f04dc1b191e2a7331a372671e1b232e270a538a3b14436fd54e1",
+   "pexels:4649850",
+   "b4cf587aab22c009258f756188383fa35327ee5b90ea1f6d96d480aa4f348667",
+   "pexels:41306120",
+   "8c37fef2583d54ced21b612e61f6e218939094efa777807dd972cfab8e5d81fd",
+   "pexels:4650359",
+   "1b6016e9c84dfe3d79d05fcc863bea770cfeff3bb517f07cfd43b216ea988411"
   ]
  },
  "discovered": [],
@@ -1104,7 +1128,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797902291499,
+  "fetchedAt": 1797929059267,
   "list": [
    {
     "key": "facebook:628058697050691",
