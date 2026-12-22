@@ -655,8 +655,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8328705",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: Makeup Gets a Little Sweeter With BYS’ Marshmallow Collection - L'Officiel Phil",
+     "remoteId": "30731877926400716",
+     "publishedAt": 1797957508840,
+     "permalink": "https://www.facebook.com/reel/30731877926400716/"
     },
     {
      "i": 4,
@@ -665,8 +671,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7334527",
+     "sourceKind": "stock",
+     "title": "funny comedy people: The 42 Most Powerful People in Podcasting 2026 - The Hollywood Reporter",
+     "remoteId": "1447857453773533",
+     "publishedAt": 1797957517939,
+     "permalink": "https://www.facebook.com/reel/1447857453773533/"
     },
     {
      "i": 5,
@@ -675,8 +687,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:3694926",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: 2027 fashion trends for men and women – what to shop next - Rest Less",
+     "remoteId": "1502303558638892",
+     "publishedAt": 1797957530805,
+     "permalink": "https://www.facebook.com/reel/1502303558638892/"
     }
    ],
    "quota": {
@@ -945,7 +963,13 @@
    "pexels:41306120",
    "8c37fef2583d54ced21b612e61f6e218939094efa777807dd972cfab8e5d81fd",
    "pexels:4650359",
-   "1b6016e9c84dfe3d79d05fcc863bea770cfeff3bb517f07cfd43b216ea988411"
+   "1b6016e9c84dfe3d79d05fcc863bea770cfeff3bb517f07cfd43b216ea988411",
+   "pexels:8328705",
+   "711894e9af5df638a2f5f8c51a1781d7957e9b67cd8f6cb7cce8b63f5bfd68f5",
+   "pexels:7334527",
+   "71963f033cd642d00d69e7b07222326c956a9e7e9e02303e17c350c377042f70",
+   "pexels:3694926",
+   "4ee1ad53d14e24dd7bebf1969ff7e1bb2e7affa81de3ca131cf0073664d35fe2"
   ]
  },
  "discovered": [],
@@ -1128,7 +1152,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797929059267,
+  "fetchedAt": 1797957496683,
   "list": [
    {
     "key": "facebook:628058697050691",
