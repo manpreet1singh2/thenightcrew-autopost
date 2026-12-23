@@ -1,110 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-17": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797478200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7017770",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Comedy Wildlife Awards 2026: Funniest animals worldwide - DW.com",
-     "remoteId": "1778179936574916",
-     "publishedAt": 1797500234850,
-     "permalink": "https://www.facebook.com/reel/1778179936574916/"
-    },
-    {
-     "i": 1,
-     "at": 1797486840000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:20071847",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: 2027 fashion trends for men and women – what to shop next - Rest Less",
-     "remoteId": "1554661583161254",
-     "publishedAt": 1797500245655,
-     "permalink": "https://www.facebook.com/reel/1554661583161254/"
-    },
-    {
-     "i": 2,
-     "at": 1797495480000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8478666",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: Snapchat Puts Reality of Christmas up in Lights — LBB - LBB - Little Black Book",
-     "remoteId": "2275933459686994",
-     "publishedAt": 1797500255793,
-     "permalink": "https://www.facebook.com/reel/2275933459686994/"
-    },
-    {
-     "i": 3,
-     "at": 1797504120000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:28495837",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: How Do You Updo? Holiday Hair Inspiration, See on Stylish Women Across New York",
-     "remoteId": "1164214859347999",
-     "publishedAt": 1797524840794,
-     "permalink": "https://www.facebook.com/reel/1164214859347999/"
-    },
-    {
-     "i": 4,
-     "at": 1797512760000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6118727",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Every Movie Fan Needs to Watch HBO’s 216 Minute Documentary About 1 Iconic Performer - Co",
-     "remoteId": "1032664399886120",
-     "publishedAt": 1797524849433,
-     "permalink": "https://www.facebook.com/reel/1032664399886120/"
-    },
-    {
-     "i": 5,
-     "at": 1797521400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8156761",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Danielle Summer - www.women.com",
-     "remoteId": "1214661154842422",
-     "publishedAt": 1797524856484,
-     "permalink": "https://www.facebook.com/reel/1214661154842422/"
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-18": {
    "slots": [
     {
@@ -723,6 +619,79 @@
      }
     }
    }
+  },
+  "2026-12-24": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798083000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798091640000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798100280000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798108920000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798117560000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798126200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1181,7 +1150,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798045861111,
+  "fetchedAt": 1798066160794,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1210,5 +1179,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-23"
+ "discoveredOn": "2026-12-24"
 }
