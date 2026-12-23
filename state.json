@@ -624,8 +624,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:31850410",
+     "sourceKind": "stock",
+     "title": "funny comedy people: 89 Dry And Hilariously Accurate British Memes That May Crack You Up (New Pics) - Bored Pa",
+     "remoteId": "1518522217082035",
+     "publishedAt": 1798019288149,
+     "permalink": "https://www.facebook.com/reel/1518522217082035/"
     },
     {
      "i": 1,
@@ -634,8 +640,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6476832",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Better Late Than Never: 50+ Carefully Chosen Last-Minute Gifts for Her - Vogue",
+     "remoteId": "2465233354223413",
+     "publishedAt": 1798019296337,
+     "permalink": "https://www.facebook.com/reel/2465233354223413/"
     },
     {
      "i": 2,
@@ -644,8 +656,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:39403480",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: 50 Funny Memes To Remind You How Awesome Cats Are - Bored Panda",
+     "remoteId": "1733575087671127",
+     "publishedAt": 1798019305027,
+     "permalink": "https://www.facebook.com/reel/1733575087671127/"
     },
     {
      "i": 3,
@@ -950,7 +968,13 @@
    "pexels:7334527",
    "71963f033cd642d00d69e7b07222326c956a9e7e9e02303e17c350c377042f70",
    "pexels:3694926",
-   "4ee1ad53d14e24dd7bebf1969ff7e1bb2e7affa81de3ca131cf0073664d35fe2"
+   "4ee1ad53d14e24dd7bebf1969ff7e1bb2e7affa81de3ca131cf0073664d35fe2",
+   "pexels:31850410",
+   "b2a6617093d8cfdc37a0092ac4717e567502cf60baca6c5e132a276eabba61d7",
+   "pexels:6476832",
+   "a2dba07814488d5795b2099168797ea442d89a639f8fb6258448643c8d4e439a",
+   "pexels:39403480",
+   "232f2e251191df1d01db3332e008c5f7ed03c62ff44f85da8fb92da1c03d0792"
   ]
  },
  "discovered": [],
@@ -1133,7 +1157,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1797991697887,
+  "fetchedAt": 1798019278715,
   "list": [
    {
     "key": "facebook:628058697050691",
