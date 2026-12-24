@@ -629,8 +629,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8724304",
+     "sourceKind": "stock",
+     "title": "funny comedy people: COLUMN: Cancel culture killed comedy - The Maneater",
+     "remoteId": "1118433384583196",
+     "publishedAt": 1798111302180,
+     "permalink": "https://www.facebook.com/reel/1118433384583196/"
     },
     {
      "i": 1,
@@ -639,8 +645,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:36580584",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Thompson Shanghai Expo is your sophisticated home base in Pudong - L'Officiel M",
+     "remoteId": "2683861195388827",
+     "publishedAt": 1798111310977,
+     "permalink": "https://www.facebook.com/reel/2683861195388827/"
     },
     {
      "i": 2,
@@ -649,8 +661,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:12405740",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: Funny Dogs of TikTok: Mind Games with Meds | TikTok - Howl.link",
+     "remoteId": "1535947658394135",
+     "publishedAt": 1798111317743,
+     "permalink": "https://www.facebook.com/reel/1535947658394135/"
     },
     {
      "i": 3,
@@ -659,8 +677,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:17937219",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: The 22 Pieces That Defined Fashion This Year - Harper's BAZAAR",
+     "remoteId": "30684156521172215",
+     "publishedAt": 1798111324466,
+     "permalink": "https://www.facebook.com/reel/30684156521172215/"
     },
     {
      "i": 4,
@@ -967,7 +991,15 @@
    "pexels:33490162",
    "baf6cd81c887fb1fff1e6da25557cf72883f42ed8d9fac5b1433a9b28c97aa49",
    "pexels:27155332",
-   "a4f37b3ae33e1ae18229c54c7d1416b3dde1cd9ee5fa1b6014090c7561a7463d"
+   "a4f37b3ae33e1ae18229c54c7d1416b3dde1cd9ee5fa1b6014090c7561a7463d",
+   "pexels:8724304",
+   "20d8c651faa776b0c54af5e41170f79d7ae11c8ba07638020e72d067e3a79fed",
+   "pexels:36580584",
+   "1d4851cd0b8a42a34379b7270acfd5190ba7fb20d36c132465eb83b5eaef5189",
+   "pexels:12405740",
+   "d70d9ec335236c0569b17ffad79325860229d5363d0d817b4c452096f5fc71aa",
+   "pexels:17937219",
+   "d0bfba8789622c2fee92ee0c0bdbd3b3f2828e9638e9c7c82ad7e00adcf5266f"
   ]
  },
  "discovered": [],
@@ -1150,7 +1182,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798081779051,
+  "fetchedAt": 1798111293540,
   "list": [
    {
     "key": "facebook:628058697050691",
