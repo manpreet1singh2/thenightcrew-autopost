@@ -1,104 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-18": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797564600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:28542303",
-     "sourceKind": "stock",
-     "title": "funny comedy people: This Instagram Account Shares 97 Memes That Are Just The Right Amount Of Funny And Relata",
-     "remoteId": "1197715992658845",
-     "publishedAt": 1797575269861,
-     "permalink": "https://www.facebook.com/reel/1197715992658845/"
-    },
-    {
-     "i": 1,
-     "at": 1797573240000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7017759",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Over 50? A Stylist Says These 5 Dated Winter Trends Could Age Your Look—Rich-Lo",
-     "remoteId": "1156596123675785",
-     "publishedAt": 1797575275885,
-     "permalink": "https://www.facebook.com/reel/1156596123675785/"
-    },
-    {
-     "i": 2,
-     "at": 1797581880000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7729003",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 25 Best K-Dramas and Korean Movies of 2026 - Rolling Stone India",
-     "remoteId": "1560949089190247",
-     "publishedAt": 1797601515680,
-     "permalink": "https://www.facebook.com/reel/1560949089190247/"
-    },
-    {
-     "i": 3,
-     "at": 1797590520000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8515955",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: The Best Albums You and Your Spotify Twin Might Have Loved in 2026 - ELLE",
-     "remoteId": "1150755247734066",
-     "publishedAt": 1797601522799,
-     "permalink": "https://www.facebook.com/reel/1150755247734066/"
-    },
-    {
-     "i": 4,
-     "at": 1797599160000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8057188",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Ron Funches Is A HUGE Wrestling Fan! Danhausen, John Cena, Stone Cold, His GCW Match - Ch",
-     "remoteId": "1196320116698180",
-     "publishedAt": 1797601535449,
-     "permalink": "https://www.facebook.com/reel/1196320116698180/"
-    },
-    {
-     "i": 5,
-     "at": 1797607800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-19": {
    "slots": [
     {
@@ -716,6 +618,79 @@
      }
     }
    }
+  },
+  "2026-12-25": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798169400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798178040000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798186680000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798195320000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798203960000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798212600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1182,7 +1157,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798111293540,
+  "fetchedAt": 1798137554081,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1211,5 +1186,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-24"
+ "discoveredOn": "2026-12-25"
 }
