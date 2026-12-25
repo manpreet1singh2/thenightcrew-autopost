@@ -644,8 +644,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:19580781",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Top Fashion and Apparel Brand Collaborations Making Headlines in 2026 - Indian ",
+     "remoteId": "1775120407318802",
+     "publishedAt": 1798205515912,
+     "permalink": "https://www.facebook.com/reel/1775120407318802/"
     },
     {
      "i": 2,
@@ -654,8 +660,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8328574",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: 10 Bluey Jokes That Are Purely For The Parents - ScreenRant",
+     "remoteId": "1218936740694597",
+     "publishedAt": 1798205523183,
+     "permalink": "https://www.facebook.com/reel/1218936740694597/"
     },
     {
      "i": 3,
@@ -664,8 +676,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:39848240",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: A Picture Is Worth a Thousand Words, But What About 700? - PAPER Magazine",
+     "remoteId": "2942026266180463",
+     "publishedAt": 1798205531372,
+     "permalink": "https://www.facebook.com/reel/2942026266180463/"
     },
     {
      "i": 4,
@@ -674,8 +692,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6607910",
+     "sourceKind": "stock",
+     "title": "funny comedy people: REVIEW: ‘The Debut’ — Julianne Moore, Paul Giamatti shine in Jesse Eisenberg’s comedy - T",
+     "remoteId": "3500927923427494",
+     "publishedAt": 1798205539012,
+     "permalink": "https://www.facebook.com/reel/3500927923427494/"
     },
     {
      "i": 5,
@@ -982,7 +1006,15 @@
    "pexels:17937219",
    "d0bfba8789622c2fee92ee0c0bdbd3b3f2828e9638e9c7c82ad7e00adcf5266f",
    "pexels:7688636",
-   "446f7fdddabfce3e852069a904f91a80b5959fe49f32cc76e746d47e11bd4dbe"
+   "446f7fdddabfce3e852069a904f91a80b5959fe49f32cc76e746d47e11bd4dbe",
+   "pexels:19580781",
+   "fd863fd41ab868d71d9fd3755956759ee956af2d24d5d0feb670e6db5a530390",
+   "pexels:8328574",
+   "6d2a0e38ad36abb17d934b5a5fadbe2d4f2d57a0086a3d3152e759d1561aed7f",
+   "pexels:39848240",
+   "70c58139f711cc2d53927afaf09e336e3200870343509f5257f04da39ea5db9f",
+   "pexels:6607910",
+   "1911eb4fa8f551df7d0bb2917b0cb303334fc29bdd136b50b4236261b3d2a05b"
   ]
  },
  "discovered": [],
@@ -1165,7 +1197,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798177474467,
+  "fetchedAt": 1798205504443,
   "list": [
    {
     "key": "facebook:628058697050691",
