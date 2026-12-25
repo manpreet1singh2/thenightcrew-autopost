@@ -1,109 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-19": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797651000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:4650063",
-     "sourceKind": "stock",
-     "title": "funny comedy people: Irene Tu finds humor in everyday life - The Maui News",
-     "remoteId": "4651017978508950",
-     "publishedAt": 1797666306081,
-     "permalink": "https://www.facebook.com/reel/4651017978508950/"
-    },
-    {
-     "i": 1,
-     "at": 1797659640000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:3694928",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: The Best Workout Clothes for Women of 2026, Tested by Fitness Experts and Style",
-     "remoteId": "1717669393193882",
-     "publishedAt": 1797666312317,
-     "permalink": "https://www.facebook.com/reel/1717669393193882/"
-    },
-    {
-     "i": 2,
-     "at": 1797668280000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8628287",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 67 Relatable Parenting Memes To Remind You That You’re Not Alone Raising These Goblin",
-     "remoteId": "1419635753456561",
-     "publishedAt": 1797688888728,
-     "permalink": "https://www.facebook.com/reel/1419635753456561/"
-    },
-    {
-     "i": 3,
-     "at": 1797676920000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8478619",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: women beauty fashion portrait",
-     "remoteId": "29596137296682005",
-     "publishedAt": 1797688897386,
-     "permalink": "https://www.facebook.com/reel/29596137296682005/"
-    },
-    {
-     "i": 4,
-     "at": 1797685560000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:40971139",
-     "sourceKind": "stock",
-     "title": "funny comedy people: funny comedy people",
-     "remoteId": "1681166603480185",
-     "publishedAt": 1797688905619,
-     "permalink": "https://www.facebook.com/reel/1681166603480185/"
-    },
-    {
-     "i": 5,
-     "at": 1797694200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "processing",
-     "attempts": 0,
-     "sourceId": "pexels:4650362",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Skip the Stuff: These Experiential Gifts Will Create Main-Character Memories (N",
-     "remoteId": "3075038572829229",
-     "publishedAt": 1797704168874
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {}
-   }
-  },
   "2026-12-20": {
    "slots": [
     {
@@ -721,6 +618,79 @@
      }
     }
    }
+  },
+  "2026-12-26": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798255800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798264440000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798273080000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798281720000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798290360000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798299000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1197,7 +1167,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798205504443,
+  "fetchedAt": 1798227822782,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1226,5 +1196,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-25"
+ "discoveredOn": "2026-12-26"
 }
