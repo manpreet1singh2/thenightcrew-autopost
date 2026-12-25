@@ -628,8 +628,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7688636",
+     "sourceKind": "stock",
+     "title": "funny comedy people: The 15 Best Comedy Actors of All Time, Ranked by Craft, Not Box Office - IMDb",
+     "remoteId": "1141325062286417",
+     "publishedAt": 1798177484666,
+     "permalink": "https://www.facebook.com/reel/1141325062286417/"
     },
     {
      "i": 1,
@@ -974,7 +980,9 @@
    "pexels:12405740",
    "d70d9ec335236c0569b17ffad79325860229d5363d0d817b4c452096f5fc71aa",
    "pexels:17937219",
-   "d0bfba8789622c2fee92ee0c0bdbd3b3f2828e9638e9c7c82ad7e00adcf5266f"
+   "d0bfba8789622c2fee92ee0c0bdbd3b3f2828e9638e9c7c82ad7e00adcf5266f",
+   "pexels:7688636",
+   "446f7fdddabfce3e852069a904f91a80b5959fe49f32cc76e746d47e11bd4dbe"
   ]
  },
  "discovered": [],
@@ -1157,7 +1165,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798154701321,
+  "fetchedAt": 1798177474467,
   "list": [
    {
     "key": "facebook:628058697050691",
