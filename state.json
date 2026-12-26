@@ -692,8 +692,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7199070",
+     "sourceKind": "stock",
+     "title": "funny comedy people: The 10 Best Comedy Shows To Watch With Your Family, Ranked - Collider",
+     "remoteId": "2317673132462818",
+     "publishedAt": 1798307980794,
+     "permalink": "https://www.facebook.com/reel/2317673132462818/"
     },
     {
      "i": 5,
@@ -702,8 +708,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:6625026",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: A 63-year-old Andhra Pradesh homemaker set out with a bicycle and one set of cl",
+     "remoteId": "1717840109871780",
+     "publishedAt": 1798307987353,
+     "permalink": "https://www.facebook.com/reel/1717840109871780/"
     }
    ],
    "quota": {
@@ -1016,7 +1028,11 @@
    "pexels:27430394",
    "7b8511c315aee3313009e2fa688eba5b35e33bbe686b76067879d60e7bf21381",
    "pexels:27155328",
-   "929d57b68b8ad239ade19a752a67c189f319c1863de810894582050f77b4e5b7"
+   "929d57b68b8ad239ade19a752a67c189f319c1863de810894582050f77b4e5b7",
+   "pexels:7199070",
+   "7545cf556db9f5c68b9d05c565885bd5bc0bd550783809d5c210bf70c970fa67",
+   "pexels:6625026",
+   "ee134911d8222b58c63d0d99896ad52ac52b6445f9ef4c11b4d89b817d62a2e3"
   ]
  },
  "discovered": [],
@@ -1199,7 +1215,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798289430855,
+  "fetchedAt": 1798307970932,
   "list": [
    {
     "key": "facebook:628058697050691",
