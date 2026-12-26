@@ -644,8 +644,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8628510",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: The 2026 Lifestyle Stock Market: Creative markets take over town as Gen Z turns",
+     "remoteId": "1524716736286889",
+     "publishedAt": 1798289441913,
+     "permalink": "https://www.facebook.com/reel/1524716736286889/"
     },
     {
      "i": 2,
@@ -654,8 +660,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:27430394",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: Money if l catch you 😂😂 #fyp #scoopz #viral #trending #funny #comedy #foryou #viral",
+     "remoteId": "2573584633167879",
+     "publishedAt": 1798289450318,
+     "permalink": "https://www.facebook.com/reel/2573584633167879/"
     },
     {
      "i": 3,
@@ -664,8 +676,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:27155328",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: Richard Gere, 77, Poses With Sons Alexander, 7, and James, 6, in Family Christm",
+     "remoteId": "1592967436186510",
+     "publishedAt": 1798289460233,
+     "permalink": "https://www.facebook.com/reel/1592967436186510/"
     },
     {
      "i": 4,
@@ -992,7 +1010,13 @@
    "pexels:6607910",
    "1911eb4fa8f551df7d0bb2917b0cb303334fc29bdd136b50b4236261b3d2a05b",
    "pexels:32244980",
-   "0219b84d4bdaa2b63db8750bab6e81cab40e1bece124fd78a4a88989c577e525"
+   "0219b84d4bdaa2b63db8750bab6e81cab40e1bece124fd78a4a88989c577e525",
+   "pexels:8628510",
+   "106274bb88407c6900d9d21448e3f0289b38fceb54f0ff9c900b7166f770803d",
+   "pexels:27430394",
+   "7b8511c315aee3313009e2fa688eba5b35e33bbe686b76067879d60e7bf21381",
+   "pexels:27155328",
+   "929d57b68b8ad239ade19a752a67c189f319c1863de810894582050f77b4e5b7"
   ]
  },
  "discovered": [],
@@ -1175,7 +1199,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798263588784,
+  "fetchedAt": 1798289430855,
   "list": [
    {
     "key": "facebook:628058697050691",
