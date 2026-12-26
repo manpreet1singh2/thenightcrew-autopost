@@ -1,115 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-20": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797737400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8431533",
-     "sourceKind": "stock",
-     "title": "funny comedy people: The Secret Life of… Max Verstappen - Formula 1",
-     "remoteId": "1714647447021307",
-     "publishedAt": 1797746798127,
-     "permalink": "https://www.facebook.com/reel/1714647447021307/"
-    },
-    {
-     "i": 1,
-     "at": 1797746040000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7114569",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Skip the Stuff: These Experiential Gifts Will Create Main-Character Memories (N",
-     "remoteId": "1620905479805874",
-     "publishedAt": 1797746804731,
-     "permalink": "https://www.facebook.com/reel/1620905479805874/"
-    },
-    {
-     "i": 2,
-     "at": 1797754680000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:29194034",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 81 Hilarious Memes To Send To Your Most Sarcastic Bestie (New Pics) - Bored Panda",
-     "remoteId": "1879039103119501",
-     "publishedAt": 1797768033888,
-     "permalink": "https://www.facebook.com/reel/1879039103119501/"
-    },
-    {
-     "i": 3,
-     "at": 1797763320000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:4650152",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: Claudine Baugh - www.women.com",
-     "remoteId": "1647806473234764",
-     "publishedAt": 1797768043790,
-     "permalink": "https://www.facebook.com/reel/1647806473234764/"
-    },
-    {
-     "i": 4,
-     "at": 1797771960000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7812622",
-     "sourceKind": "stock",
-     "title": "funny comedy people: 62 Posts Reveal How Some Husbands Blame Their Wives For The Most Ridiculous Everyday Prob",
-     "remoteId": "3191069534586769",
-     "publishedAt": 1797786718942,
-     "permalink": "https://www.facebook.com/reel/3191069534586769/"
-    },
-    {
-     "i": 5,
-     "at": 1797780600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7679961",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: The Most Beautiful Female Korean Influencers - Ranker",
-     "remoteId": "4629011200713530",
-     "publishedAt": 1797786727296,
-     "permalink": "https://www.facebook.com/reel/4629011200713530/"
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {
-     "@thenightcrew.club": {
-      "used": 0,
-      "limit": 100
-     }
-    }
-   }
-  },
   "2026-12-21": {
    "slots": [
     {
@@ -727,6 +618,79 @@
      }
     }
    }
+  },
+  "2026-12-27": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798342200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798350840000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798359480000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798368120000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798376760000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798385400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1215,7 +1179,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798307970932,
+  "fetchedAt": 1798321211246,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1244,5 +1208,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-26"
+ "discoveredOn": "2026-12-27"
 }
