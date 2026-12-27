@@ -671,8 +671,9 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "skipped",
+     "attempts": 0,
+     "error": "queue me nayi approved/stock video nahi"
     },
     {
      "i": 4,
@@ -681,8 +682,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:4650062",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Comedy Wildlife Awards 2026: Funniest animals worldwide - DW.com",
+     "remoteId": "1206198325117871",
+     "publishedAt": 1798387239486,
+     "permalink": "https://www.facebook.com/reel/1206198325117871/"
     },
     {
      "i": 5,
@@ -691,8 +698,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:7856593",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: The 2026 Lifestyle Stock Market: Creative markets take over town as Gen Z turns",
+     "remoteId": "1239458708412008",
+     "publishedAt": 1798387247846,
+     "permalink": "https://www.facebook.com/reel/1239458708412008/"
     }
    ],
    "quota": {
@@ -1013,7 +1026,11 @@
    "pexels:27730871",
    "543d0e3e57269778a982fe67d41b3b3dfca99cc38641fe75277b40b348ef8db8",
    "pexels:30164412",
-   "66ea0fc511c41e1472f4eb84389c2aa5f65a396372636010af52312c303f9137"
+   "66ea0fc511c41e1472f4eb84389c2aa5f65a396372636010af52312c303f9137",
+   "pexels:4650062",
+   "fd5d74da770b4e30357e7b5ad808bbf6a629a45f9006a80d49f6a6d3f76144d3",
+   "pexels:7856593",
+   "db55ba59f410cdaf0253478bdfbdabbd1bdf48fe693e12d410d07b0c9a0156cb"
   ]
  },
  "discovered": [],
@@ -1196,7 +1213,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798360800241,
+  "fetchedAt": 1798387225024,
   "list": [
    {
     "key": "facebook:628058697050691",
