@@ -628,8 +628,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:27730871",
+     "sourceKind": "stock",
+     "title": "funny comedy people: Santa, Banta and the Bot - Open Magazine",
+     "remoteId": "1521942773457201",
+     "publishedAt": 1798360811605,
+     "permalink": "https://www.facebook.com/reel/1521942773457201/"
     },
     {
      "i": 1,
@@ -638,8 +644,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:30164412",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: The 2026 Lifestyle Stock Market: Creative markets take over town as Gen Z turns",
+     "remoteId": "1519111266310676",
+     "publishedAt": 1798360819934,
+     "permalink": "https://www.facebook.com/reel/1519111266310676/"
     },
     {
      "i": 2,
@@ -648,8 +660,9 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "skipped",
+     "attempts": 0,
+     "error": "queue me nayi approved/stock video nahi"
     },
     {
      "i": 3,
@@ -996,7 +1009,11 @@
    "pexels:7199070",
    "7545cf556db9f5c68b9d05c565885bd5bc0bd550783809d5c210bf70c970fa67",
    "pexels:6625026",
-   "ee134911d8222b58c63d0d99896ad52ac52b6445f9ef4c11b4d89b817d62a2e3"
+   "ee134911d8222b58c63d0d99896ad52ac52b6445f9ef4c11b4d89b817d62a2e3",
+   "pexels:27730871",
+   "543d0e3e57269778a982fe67d41b3b3dfca99cc38641fe75277b40b348ef8db8",
+   "pexels:30164412",
+   "66ea0fc511c41e1472f4eb84389c2aa5f65a396372636010af52312c303f9137"
   ]
  },
  "discovered": [],
@@ -1179,7 +1196,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798334549440,
+  "fetchedAt": 1798360800241,
   "list": [
    {
     "key": "facebook:628058697050691",
