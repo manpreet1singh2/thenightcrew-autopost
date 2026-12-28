@@ -1,115 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-22": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797910200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:4649850",
-     "sourceKind": "stock",
-     "title": "funny comedy people: 89 Absurdly Unexpected Memes For People Who Have Given Up Trying To Explain Their Sense O",
-     "remoteId": "1823153895419516",
-     "publishedAt": 1797929074991,
-     "permalink": "https://www.facebook.com/reel/1823153895419516/"
-    },
-    {
-     "i": 1,
-     "at": 1797918840000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:41306120",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Women in their 30s, 40s, 50s and 60s share the bathers making them feel bloody ",
-     "remoteId": "1486975096162359",
-     "publishedAt": 1797929085560,
-     "permalink": "https://www.facebook.com/reel/1486975096162359/"
-    },
-    {
-     "i": 2,
-     "at": 1797927480000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:4650359",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 25 Relatable And Trending Spongebob Memes For Every Situation - Yahoo News Singapore",
-     "remoteId": "961881950223365",
-     "publishedAt": 1797929094064,
-     "permalink": "https://www.facebook.com/reel/961881950223365/"
-    },
-    {
-     "i": 3,
-     "at": 1797936120000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8328705",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: Makeup Gets a Little Sweeter With BYS’ Marshmallow Collection - L'Officiel Phil",
-     "remoteId": "30731877926400716",
-     "publishedAt": 1797957508840,
-     "permalink": "https://www.facebook.com/reel/30731877926400716/"
-    },
-    {
-     "i": 4,
-     "at": 1797944760000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7334527",
-     "sourceKind": "stock",
-     "title": "funny comedy people: The 42 Most Powerful People in Podcasting 2026 - The Hollywood Reporter",
-     "remoteId": "1447857453773533",
-     "publishedAt": 1797957517939,
-     "permalink": "https://www.facebook.com/reel/1447857453773533/"
-    },
-    {
-     "i": 5,
-     "at": 1797953400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:3694926",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: 2027 fashion trends for men and women – what to shop next - Rest Less",
-     "remoteId": "1502303558638892",
-     "publishedAt": 1797957530805,
-     "permalink": "https://www.facebook.com/reel/1502303558638892/"
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {
-     "@thenightcrew.club": {
-      "used": 0,
-      "limit": 100
-     }
-    }
-   }
-  },
   "2026-12-23": {
    "slots": [
     {
@@ -701,6 +592,79 @@
      }
     }
    }
+  },
+  "2026-12-29": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798515000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798523640000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798532280000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798540920000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798549560000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798558200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1197,7 +1161,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798444649291,
+  "fetchedAt": 1798484008091,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1226,5 +1190,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-28"
+ "discoveredOn": "2026-12-29"
 }
