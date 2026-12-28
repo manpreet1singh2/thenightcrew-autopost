@@ -636,8 +636,9 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "skipped",
+     "attempts": 0,
+     "error": "queue me nayi approved/stock video nahi"
     },
     {
      "i": 1,
@@ -646,8 +647,9 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "skipped",
+     "attempts": 0,
+     "error": "queue me nayi approved/stock video nahi"
     },
     {
      "i": 2,
@@ -1195,7 +1197,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798419293000,
+  "fetchedAt": 1798444649291,
   "list": [
    {
     "key": "facebook:628058697050691",
