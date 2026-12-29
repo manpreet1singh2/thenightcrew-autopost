@@ -1,115 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-23": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1797996600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:31850410",
-     "sourceKind": "stock",
-     "title": "funny comedy people: 89 Dry And Hilariously Accurate British Memes That May Crack You Up (New Pics) - Bored Pa",
-     "remoteId": "1518522217082035",
-     "publishedAt": 1798019288149,
-     "permalink": "https://www.facebook.com/reel/1518522217082035/"
-    },
-    {
-     "i": 1,
-     "at": 1798005240000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6476832",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Better Late Than Never: 50+ Carefully Chosen Last-Minute Gifts for Her - Vogue",
-     "remoteId": "2465233354223413",
-     "publishedAt": 1798019296337,
-     "permalink": "https://www.facebook.com/reel/2465233354223413/"
-    },
-    {
-     "i": 2,
-     "at": 1798013880000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:39403480",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 50 Funny Memes To Remind You How Awesome Cats Are - Bored Panda",
-     "remoteId": "1733575087671127",
-     "publishedAt": 1798019305027,
-     "permalink": "https://www.facebook.com/reel/1733575087671127/"
-    },
-    {
-     "i": 3,
-     "at": 1798022520000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:41816922",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: women beauty fashion portrait",
-     "remoteId": "1706801057903416",
-     "publishedAt": 1798045870711,
-     "permalink": "https://www.facebook.com/reel/1706801057903416/"
-    },
-    {
-     "i": 4,
-     "at": 1798031160000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:33490162",
-     "sourceKind": "stock",
-     "title": "funny comedy people: East of Eden to DTF St Louis: The 26 best TV shows of 2026 - BBC",
-     "remoteId": "1640436517360511",
-     "publishedAt": 1798045879636,
-     "permalink": "https://www.facebook.com/reel/1640436517360511/"
-    },
-    {
-     "i": 5,
-     "at": 1798039800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:27155332",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Women in their 30s, 40s, 50s and 60s share the bathers making them feel bloody ",
-     "remoteId": "2441304696681324",
-     "publishedAt": 1798045887396,
-     "permalink": "https://www.facebook.com/reel/2441304696681324/"
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {
-     "@thenightcrew.club": {
-      "used": 0,
-      "limit": 100
-     }
-    }
-   }
-  },
   "2026-12-24": {
    "slots": [
     {
@@ -669,6 +560,79 @@
      }
     }
    }
+  },
+  "2026-12-30": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798601400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798610040000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798618680000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798627320000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798635960000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798644600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1165,7 +1129,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798541084719,
+  "fetchedAt": 1798569820635,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1194,5 +1158,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-29"
+ "discoveredOn": "2026-12-30"
 }
