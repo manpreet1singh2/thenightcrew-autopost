@@ -1,103 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-24": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1798083000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8724304",
-     "sourceKind": "stock",
-     "title": "funny comedy people: COLUMN: Cancel culture killed comedy - The Maneater",
-     "remoteId": "1118433384583196",
-     "publishedAt": 1798111302180,
-     "permalink": "https://www.facebook.com/reel/1118433384583196/"
-    },
-    {
-     "i": 1,
-     "at": 1798091640000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:36580584",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Thompson Shanghai Expo is your sophisticated home base in Pudong - L'Officiel M",
-     "remoteId": "2683861195388827",
-     "publishedAt": 1798111310977,
-     "permalink": "https://www.facebook.com/reel/2683861195388827/"
-    },
-    {
-     "i": 2,
-     "at": 1798100280000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:12405740",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: Funny Dogs of TikTok: Mind Games with Meds | TikTok - Howl.link",
-     "remoteId": "1535947658394135",
-     "publishedAt": 1798111317743,
-     "permalink": "https://www.facebook.com/reel/1535947658394135/"
-    },
-    {
-     "i": 3,
-     "at": 1798108920000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:17937219",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: The 22 Pieces That Defined Fashion This Year - Harper's BAZAAR",
-     "remoteId": "30684156521172215",
-     "publishedAt": 1798111324466,
-     "permalink": "https://www.facebook.com/reel/30684156521172215/"
-    },
-    {
-     "i": 4,
-     "at": 1798117560000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
-    },
-    {
-     "i": 5,
-     "at": 1798126200000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {
-     "@thenightcrew.club": {
-      "used": 0,
-      "limit": 100
-     }
-    }
-   }
-  },
   "2026-12-25": {
    "slots": [
     {
@@ -654,6 +557,79 @@
      }
     }
    }
+  },
+  "2026-12-31": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798687800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798696440000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798705080000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798713720000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798722360000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798731000000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1156,7 +1132,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798646296808,
+  "fetchedAt": 1798667926764,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1185,5 +1161,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-30"
+ "discoveredOn": "2026-12-31"
 }
