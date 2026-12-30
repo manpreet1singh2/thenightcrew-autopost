@@ -592,8 +592,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:20416790",
+     "sourceKind": "stock",
+     "title": "relatable funny moments: Sarah Michelle Gellar’s Daughter Charlotte, 17, Has Hilarious 3-Word Reaction to Her ",
+     "remoteId": "1232751912649670",
+     "publishedAt": 1798646308271,
+     "permalink": "https://www.facebook.com/reel/1232751912649670/"
     },
     {
      "i": 3,
@@ -602,8 +608,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:27155339",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: Dior Releases a New Chapter of Its Lady Dior Campaign With Rihanna - Oui Speak ",
+     "remoteId": "1057763094042925",
+     "publishedAt": 1798646318009,
+     "permalink": "https://www.facebook.com/reel/1057763094042925/"
     },
     {
      "i": 4,
@@ -612,8 +624,9 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "skipped",
+     "attempts": 0,
+     "error": "queue me nayi approved/stock video nahi"
     },
     {
      "i": 5,
@@ -622,8 +635,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8136213",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: Skinny Cigarettes Are Back In Fashion. The Health Risks Never Slimmed Down - 2o",
+     "remoteId": "1388577729947771",
+     "publishedAt": 1798646328670,
+     "permalink": "https://www.facebook.com/reel/1388577729947771/"
     }
    ],
    "quota": {
@@ -948,7 +967,13 @@
    "pexels:4650062",
    "fd5d74da770b4e30357e7b5ad808bbf6a629a45f9006a80d49f6a6d3f76144d3",
    "pexels:7856593",
-   "db55ba59f410cdaf0253478bdfbdabbd1bdf48fe693e12d410d07b0c9a0156cb"
+   "db55ba59f410cdaf0253478bdfbdabbd1bdf48fe693e12d410d07b0c9a0156cb",
+   "pexels:20416790",
+   "8717090bc594df725eb43e0f64d5495b4e4b65f7d7e363943d91f0d5b01fc9e9",
+   "pexels:27155339",
+   "63398638b1d01ccbb20d1d730ec5143a794cc03f956dbe20b8b5b1f29932f61e",
+   "pexels:8136213",
+   "e990db006804512033dda99ce14ccf5646517b7e759fc67e8f765d211b928238"
   ]
  },
  "discovered": [],
@@ -1131,7 +1156,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798616969915,
+  "fetchedAt": 1798646296808,
   "list": [
    {
     "key": "facebook:628058697050691",
