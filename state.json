@@ -1,109 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-25": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1798169400000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7688636",
-     "sourceKind": "stock",
-     "title": "funny comedy people: The 15 Best Comedy Actors of All Time, Ranked by Craft, Not Box Office - IMDb",
-     "remoteId": "1141325062286417",
-     "publishedAt": 1798177484666,
-     "permalink": "https://www.facebook.com/reel/1141325062286417/"
-    },
-    {
-     "i": 1,
-     "at": 1798178040000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:19580781",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: Top Fashion and Apparel Brand Collaborations Making Headlines in 2026 - Indian ",
-     "remoteId": "1775120407318802",
-     "publishedAt": 1798205515912,
-     "permalink": "https://www.facebook.com/reel/1775120407318802/"
-    },
-    {
-     "i": 2,
-     "at": 1798186680000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8328574",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: 10 Bluey Jokes That Are Purely For The Parents - ScreenRant",
-     "remoteId": "1218936740694597",
-     "publishedAt": 1798205523183,
-     "permalink": "https://www.facebook.com/reel/1218936740694597/"
-    },
-    {
-     "i": 3,
-     "at": 1798195320000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:39848240",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: A Picture Is Worth a Thousand Words, But What About 700? - PAPER Magazine",
-     "remoteId": "2942026266180463",
-     "publishedAt": 1798205531372,
-     "permalink": "https://www.facebook.com/reel/2942026266180463/"
-    },
-    {
-     "i": 4,
-     "at": 1798203960000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6607910",
-     "sourceKind": "stock",
-     "title": "funny comedy people: REVIEW: ‘The Debut’ — Julianne Moore, Paul Giamatti shine in Jesse Eisenberg’s comedy - T",
-     "remoteId": "3500927923427494",
-     "publishedAt": 1798205539012,
-     "permalink": "https://www.facebook.com/reel/3500927923427494/"
-    },
-    {
-     "i": 5,
-     "at": 1798212600000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {
-     "@thenightcrew.club": {
-      "used": 0,
-      "limit": 100
-     }
-    }
-   }
-  },
   "2026-12-26": {
    "slots": [
     {
@@ -633,6 +530,79 @@
      }
     }
    }
+  },
+  "2027-01-01": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798774200000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798782840000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798791480000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798800120000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798808760000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798817400000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1135,7 +1105,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798713265604,
+  "fetchedAt": 1798742184287,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1164,5 +1134,5 @@
    }
   ]
  },
- "discoveredOn": "2026-12-31"
+ "discoveredOn": "2027-01-01"
 }
