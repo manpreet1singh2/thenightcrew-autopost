@@ -572,8 +572,9 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "relatable funny moments",
-     "status": "pending",
-     "attempts": 0
+     "status": "skipped",
+     "attempts": 0,
+     "error": "queue me nayi approved/stock video nahi"
     },
     {
      "i": 3,
@@ -582,8 +583,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "women beauty fashion portrait",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:19327084",
+     "sourceKind": "stock",
+     "title": "women beauty fashion portrait: R29 Editors’ Picks: Fashion & Beauty Finds We’re Buying In January - Refinery29",
+     "remoteId": "2356074755183491",
+     "publishedAt": 1798821324271,
+     "permalink": "https://www.facebook.com/reel/2356074755183491/"
     },
     {
      "i": 4,
@@ -592,8 +599,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:3700267",
+     "sourceKind": "stock",
+     "title": "funny comedy people: ‘The Baltimorons’ is a fun and quirky romantic comedy - review - The Jerusalem Post",
+     "remoteId": "2132976870682491",
+     "publishedAt": 1798821330858,
+     "permalink": "https://www.facebook.com/reel/2132976870682491/"
     },
     {
      "i": 5,
@@ -602,8 +615,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:19327088",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: From the soft pixie to the butterfly cut, the best mature haircuts for every ha",
+     "remoteId": "1859173195038227",
+     "publishedAt": 1798821341416,
+     "permalink": "https://www.facebook.com/reel/1859173195038227/"
     }
    ],
    "quota": {
@@ -938,7 +957,13 @@
    "pexels:8628513",
    "059744149fda2d8460eea28a30533d7e4be9c0d63ee3b9ff810b050aa37558a0",
    "pexels:41991639",
-   "83c16a96d5f9832832fbc43449c41fccb65ad1813a59f839c931a9c4542ead8c"
+   "83c16a96d5f9832832fbc43449c41fccb65ad1813a59f839c931a9c4542ead8c",
+   "pexels:19327084",
+   "0e18421fddb55c1d635b7d57af84506dcd3c4d6e5a38c369a5506376edd4c321",
+   "pexels:3700267",
+   "356d5836f9f0545179b7942dde49caba18441b117e37d85f8dbca4745e7cad26",
+   "pexels:19327088",
+   "32549cf58b654d5c7f3b7cc31e45f3657c5078484127ef2b6d7c0ec47e20ff19"
   ]
  },
  "discovered": [],
@@ -1121,7 +1146,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798790617394,
+  "fetchedAt": 1798821310254,
   "list": [
    {
     "key": "facebook:628058697050691",
