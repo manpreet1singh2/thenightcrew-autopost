@@ -1,115 +1,6 @@
 {
  "target": 6,
  "days": {
-  "2026-12-26": {
-   "slots": [
-    {
-     "i": 0,
-     "at": 1798255800000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:32244980",
-     "sourceKind": "stock",
-     "title": "funny comedy people: The 15 Best Comedy Actors of All Time, Ranked by Craft, Not Box Office - IMDb",
-     "remoteId": "3095303897488523",
-     "publishedAt": 1798263599567,
-     "permalink": "https://www.facebook.com/reel/3095303897488523/"
-    },
-    {
-     "i": 1,
-     "at": 1798264440000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:8628510",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: The 2026 Lifestyle Stock Market: Creative markets take over town as Gen Z turns",
-     "remoteId": "1524716736286889",
-     "publishedAt": 1798289441913,
-     "permalink": "https://www.facebook.com/reel/1524716736286889/"
-    },
-    {
-     "i": 2,
-     "at": 1798273080000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "relatable funny moments",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:27430394",
-     "sourceKind": "stock",
-     "title": "relatable funny moments: Money if l catch you 😂😂 #fyp #scoopz #viral #trending #funny #comedy #foryou #viral",
-     "remoteId": "2573584633167879",
-     "publishedAt": 1798289450318,
-     "permalink": "https://www.facebook.com/reel/2573584633167879/"
-    },
-    {
-     "i": 3,
-     "at": 1798281720000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "women beauty fashion portrait",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:27155328",
-     "sourceKind": "stock",
-     "title": "women beauty fashion portrait: Richard Gere, 77, Poses With Sons Alexander, 7, and James, 6, in Family Christm",
-     "remoteId": "1592967436186510",
-     "publishedAt": 1798289460233,
-     "permalink": "https://www.facebook.com/reel/1592967436186510/"
-    },
-    {
-     "i": 4,
-     "at": 1798290360000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "funny comedy people",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:7199070",
-     "sourceKind": "stock",
-     "title": "funny comedy people: The 10 Best Comedy Shows To Watch With Your Family, Ranked - Collider",
-     "remoteId": "2317673132462818",
-     "publishedAt": 1798307980794,
-     "permalink": "https://www.facebook.com/reel/2317673132462818/"
-    },
-    {
-     "i": 5,
-     "at": 1798299000000,
-     "channel": "facebook:628058697050691",
-     "channelName": "The night crew",
-     "platform": "facebook",
-     "topic": "adult women fashion lifestyle",
-     "status": "published",
-     "attempts": 0,
-     "sourceId": "pexels:6625026",
-     "sourceKind": "stock",
-     "title": "adult women fashion lifestyle: A 63-year-old Andhra Pradesh homemaker set out with a bicycle and one set of cl",
-     "remoteId": "1717840109871780",
-     "publishedAt": 1798307987353,
-     "permalink": "https://www.facebook.com/reel/1717840109871780/"
-    }
-   ],
-   "quota": {
-    "youtubeUnits": 0,
-    "instagram": {
-     "@thenightcrew.club": {
-      "used": 0,
-      "limit": 100
-     }
-    }
-   }
-  },
   "2026-12-27": {
    "slots": [
     {
@@ -634,6 +525,79 @@
      }
     }
    }
+  },
+  "2027-01-02": {
+   "slots": [
+    {
+     "i": 0,
+     "at": 1798860600000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 1,
+     "at": 1798869240000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 2,
+     "at": 1798877880000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "relatable funny moments",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 3,
+     "at": 1798886520000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "women beauty fashion portrait",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 4,
+     "at": 1798895160000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "funny comedy people",
+     "status": "pending",
+     "attempts": 0
+    },
+    {
+     "i": 5,
+     "at": 1798903800000,
+     "channel": "facebook:628058697050691",
+     "channelName": "The night crew",
+     "platform": "facebook",
+     "topic": "adult women fashion lifestyle",
+     "status": "pending",
+     "attempts": 0
+    }
+   ],
+   "quota": {
+    "youtubeUnits": 0,
+    "instagram": {
+     "@thenightcrew.club": {
+      "used": 0,
+      "limit": 100
+     }
+    }
+   }
   }
  },
  "posted": {
@@ -1146,7 +1110,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798821310254,
+  "fetchedAt": 1798843153152,
   "list": [
    {
     "key": "facebook:628058697050691",
@@ -1175,5 +1139,5 @@
    }
   ]
  },
- "discoveredOn": "2027-01-01"
+ "discoveredOn": "2027-01-02"
 }
