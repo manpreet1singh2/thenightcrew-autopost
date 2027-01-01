@@ -540,8 +540,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "funny comedy people",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:8628513",
+     "sourceKind": "stock",
+     "title": "funny comedy people: 50 wonderful things from 2026 - NPR",
+     "remoteId": "1008067028770989",
+     "publishedAt": 1798790630156,
+     "permalink": "https://www.facebook.com/reel/1008067028770989/"
     },
     {
      "i": 1,
@@ -550,8 +556,14 @@
      "channelName": "The night crew",
      "platform": "facebook",
      "topic": "adult women fashion lifestyle",
-     "status": "pending",
-     "attempts": 0
+     "status": "published",
+     "attempts": 0,
+     "sourceId": "pexels:41991639",
+     "sourceKind": "stock",
+     "title": "adult women fashion lifestyle: adult women fashion lifestyle",
+     "remoteId": "1913575513158568",
+     "publishedAt": 1798790637030,
+     "permalink": "https://www.facebook.com/reel/1913575513158568/"
     },
     {
      "i": 2,
@@ -922,7 +934,11 @@
    "pexels:27155339",
    "63398638b1d01ccbb20d1d730ec5143a794cc03f956dbe20b8b5b1f29932f61e",
    "pexels:8136213",
-   "e990db006804512033dda99ce14ccf5646517b7e759fc67e8f765d211b928238"
+   "e990db006804512033dda99ce14ccf5646517b7e759fc67e8f765d211b928238",
+   "pexels:8628513",
+   "059744149fda2d8460eea28a30533d7e4be9c0d63ee3b9ff810b050aa37558a0",
+   "pexels:41991639",
+   "83c16a96d5f9832832fbc43449c41fccb65ad1813a59f839c931a9c4542ead8c"
   ]
  },
  "discovered": [],
@@ -1105,7 +1121,7 @@
   }
  ],
  "accounts": {
-  "fetchedAt": 1798762638186,
+  "fetchedAt": 1798790617394,
   "list": [
    {
     "key": "facebook:628058697050691",
