@@ -1,10 +1,10 @@
 # 📊 TheNightCrew Publishing Dashboard
-_Last update: 2 Jan 2027, 4:47 pm IST · auto-refresh har ghante_
+_Last update: 2 Jan 2027, 11:42 pm IST · auto-refresh har ghante_
 
 ## Aaj (2027-01-02) — target 6
 | ✅ Published | ⏳ Processing | 🕒 Pending | 🔁 Retry | ❌ Failed | ⏭️ Skipped |
 |---|---|---|---|---|---|
-| 0 | 0 | 2 | 0 | 0 | 4 |
+| 0 | 0 | 0 | 0 | 0 | 6 |
 
 ## Connected accounts
 | Platform | Account | Eligible | Followers / Subs | Aaj published |
@@ -19,8 +19,8 @@ _Last update: 2 Jan 2027, 4:47 pm IST · auto-refresh har ghante_
 | 2 | 11:24 am | The night crew | ⏭️ skipped | – | `queue me nayi approved/stock video nahi` |
 | 3 | 1:48 pm | The night crew | ⏭️ skipped | – | `queue me nayi approved/stock video nahi` |
 | 4 | 4:12 pm | The night crew | ⏭️ skipped | – | `queue me nayi approved/stock video nahi` |
-| 5 | 6:36 pm | The night crew | 🕒 pending | – |  |
-| 6 | 9:00 pm | The night crew | 🕒 pending | – |  |
+| 5 | 6:36 pm | The night crew | ⏭️ skipped | – | `queue me nayi approved/stock video nahi` |
+| 6 | 9:00 pm | The night crew | ⏭️ skipped | – | `queue me nayi approved/stock video nahi` |
 
 ## Quota (aaj)
 - YouTube: 0 / 10,000 units (upload ≈ 1,600)
